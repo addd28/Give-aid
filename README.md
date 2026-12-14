@@ -195,12 +195,33 @@ flutter run
 
 ## 5. Tính năng tùy chọn (PayPal Sandbox & Email local)
 
-- **PayPal Sandbox (USD):** Mặc định không lưu credentials thật trong repository. Để cấu hình thanh toán PayPal Sandbox cho Give-AID và các chiến dịch, xem hướng dẫn tại [docs/PAYPAL_SANDBOX_SETUP.md](docs/PAYPAL_SANDBOX_SETUP.md) và cấu trúc mẫu ở [backend/GiveAid.Api/appsettings.Example.json](backend/GiveAid.Api/appsettings.Example.json).
-- **Bắt email local (không gửi email ra Internet):**
-  ```powershell
-  powershell -NoProfile -File scripts/Start-LocalEmailCapture.ps1
-  ```
-  Sau đó cấu hình `Email__Enabled=true`, `Email__Host=127.0.0.1`, `Email__Port=1025` khi chạy API.
+### 5.1. Cấu hình thanh toán PayPal Sandbox (USD)
+
+> Repository **không chứa** `ClientId` / `ClientSecret` / `MerchantId` PayPal thật để đảm bảo bảo mật. Sau khi clone về, bạn cần nối tài khoản PayPal Sandbox theo 3 bước sau để thanh toán thử USD (cả Web và Mobile):
+
+1. **Lấy khóa Sandbox:** Đăng nhập [PayPal Developer](https://developer.paypal.com) → **Apps & Credentials → Sandbox** → tạo/mở REST App thuộc tài khoản **Sandbox Business** để lấy `Client ID`, `Client Secret` và `Merchant ID` (dùng tài khoản **Sandbox Personal** để đóng vai người quyên góp khi test).
+2. **Lưu khóa vào `.NET User Secrets` bằng script có sẵn:**
+   ```powershell
+   # Tài khoản nhận quyên góp cho Give-AID
+   powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Set-PayPalSandboxAccount.ps1 -ConfigurationKey GiveAid
+
+   # (Tùy chọn) Tài khoản nhận quyên góp riêng cho NGO / chiến dịch
+   powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Set-PayPalSandboxAccount.ps1 -ConfigurationKey Organization
+   ```
+   Khởi động lại Backend sau khi lưu khóa.
+3. **Duyệt bên nhận trên trang Admin:**
+   - Mở `http://localhost:5173/admin/recipients` (đăng nhập bằng tài khoản Admin đã tạo ở mục 2.5).
+   - Tạo và duyệt bên nhận với `ConfigurationKey` tương ứng (`GiveAid` cho Give-AID trực tiếp, hoặc `Organization` gắn với NGO), bấm kiểm tra kết nối, rồi gắn bên nhận đó cho các chiến dịch USD đang mở.
+
+Xem hướng dẫn chi tiết hơn (bao gồm Card Fields và chế độ checkout thử) tại [docs/PAYPAL_SANDBOX_SETUP.md](docs/PAYPAL_SANDBOX_SETUP.md) và cấu trúc mẫu ở [backend/GiveAid.Api/appsettings.Example.json](backend/GiveAid.Api/appsettings.Example.json).
+
+### 5.2. Bắt email local (không gửi email ra Internet)
+
+```powershell
+powershell -NoProfile -File scripts/Start-LocalEmailCapture.ps1
+```
+
+Sau đó cấu hình `Email__Enabled=true`, `Email__Host=127.0.0.1`, `Email__Port=1025` khi chạy API.
 
 ---
 
