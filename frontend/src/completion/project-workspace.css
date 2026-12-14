@@ -1,0 +1,16 @@
+.project-workspace { min-width: 0; }
+.project-workspace-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-block: 16px; }
+.project-workspace-tabs { display: flex; gap: 8px; flex-wrap: wrap; padding-block-end: 14px; border-block-end: 1px solid var(--border-subtle); margin-block-end: 22px; }
+.project-workspace-tabs .button[aria-current=page] { color: var(--on-primary); background: var(--action-primary); border-color: var(--action-primary); }
+.project-actions-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr)); gap: 12px; margin-top: 14px; }
+.project-actions-grid > * { display: grid; justify-items: start; gap: 4px; color: var(--action-primary); padding: 13px; background: var(--surface-soft); border: 1px solid var(--border-subtle); border-radius: 10px; text-align: start; }
+.project-actions-grid strong { font-size: 1.45rem; line-height: 1.2; }
+.project-actions-grid span { color: var(--text-primary); font-size: .84rem; }
+.workflow-post-editor { display: grid; align-items: start; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 16px; }
+.workflow-post-card > img { width: 100%; max-width: 100%; max-height: 180px; object-fit: cover; border-radius: 8px; }
+.workflow-post-article { max-width: 840px; margin-block: 16px; }
+.workflow-post-cover { margin-block: 14px; }
+.workflow-post-cover img { display: block; max-width: 100%; max-height: 440px; object-fit: cover; border-radius: 12px; }
+.workflow-preview { margin-block: 16px; border: 1px dashed var(--border-control); padding: clamp(10px, 2vw, 20px); border-radius: 10px; }
+.embedded-posts { margin-top: 20px; }
+@media (max-width: 900px) { .workflow-post-editor { grid-template-columns: minmax(0, 1fr); } }

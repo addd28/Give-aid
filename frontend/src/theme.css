@@ -1,0 +1,68 @@
+/* Give-AID role tokens: change the palette here, not in individual pages. */
+@layer base {
+  :root {
+    --surface-canvas: #FAF7F0;
+    --surface-card: #FFFDF9;
+    --surface-soft: #DCE8DD;
+    --surface-pressed: #C9DCCB;
+    --heading: #356859;
+    --text-primary: #293B34;
+    --text-muted: #56665D;
+    --text-inverse: #FAF7F0;
+    --text-inverse-muted: #DCE8DD;
+    --border-subtle: #D7DED5;
+    --border-control: #7B8F80;
+    --action-primary: #356859;
+    --action-hover: #2B5549;
+    --action-pressed: #24473D;
+    --on-primary: #FFFFFF;
+    --accent: #E7AA8D;
+    --on-accent: #293B34;
+    --disabled-bg: #E4E7E1;
+    --disabled-text: #667369;
+    --focus-ring: #356859;
+    --focus-inverse: #FAF7F0;
+    --success-bg: #DCE8DD;
+    --success-text: #356859;
+    --error-bg: #FBEAE7;
+    --error-text: #A9433E;
+    --danger: #B64B45;
+    --danger-hover: #A9433E;
+    --danger-pressed: #913B36;
+    --warning-bg: #FFF1D6;
+    --warning-text: #7A4B00;
+    --processing-bg: #EDF2EE;
+    --processing-text: #356859;
+    --shadow-soft: rgb(41 59 52 / 7%);
+    --shadow-panel: rgb(41 59 52 / 14%);
+    --dot-color: rgb(53 104 89 / 14%);
+    --grid-color: rgb(53 104 89 / 5%);
+    --overlay: rgb(41 59 52 / 28%);
+    --hero-scrim: #172D24;
+    --skeleton-highlight: #E8EEE5;
+    --color-duration: 180ms;
+
+    /* Compatibility names used by the existing subpages. */
+    --muted: var(--text-muted);
+    --line: var(--border-subtle);
+    --green: var(--action-primary);
+  }
+
+  :where(h1, h2, h3, h4, h5, h6) { color: var(--heading); }
+  ::selection { background: var(--surface-pressed); color: var(--text-primary); }
+  :where(input, textarea, select) { accent-color: var(--action-primary); }
+  :where(input:not([type="checkbox"]):not([type="radio"]), textarea, select) { background-color: var(--surface-card); color: var(--text-primary); border-color: var(--border-control); }
+  :where(a, button, input, textarea, select, summary) {
+    transition-property: color, background-color, border-color, outline-color;
+    transition-duration: var(--color-duration);
+  }
+  :where(a:hover) { text-decoration: underline; text-underline-offset: 4px; }
+}
+
+/* Scoped inverse tokens keep headings and keyboard focus visible on green panels. */
+.theme-inverse {
+  --heading: var(--text-inverse);
+  --muted: var(--text-inverse-muted);
+  --focus-ring: var(--focus-inverse);
+  color: var(--text-inverse);
+}

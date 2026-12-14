@@ -1,0 +1,67 @@
+.giveaid-funds-page { max-width: 960px; }
+#campaign-transparency { scroll-margin-top: 112px; }
+.funds-panel { min-width: 0; }
+.funds-header { margin-bottom: 16px; }
+.funds-header h1, .funds-header h2 { margin: 0; color: var(--heading); line-height: 1.2; }
+.funds-header h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.funds-header h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); }
+.funds-header p, .funds-timeline-heading p { margin: 7px 0 0; color: var(--text-muted); font-size: .875rem; }
+
+.funds-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 0; border: 1px solid var(--border-subtle); border-radius: 12px; overflow: hidden; background: var(--border-subtle); }
+.funds-figures > div { min-width: 0; padding: clamp(12px, 2vw, 18px); background: var(--surface-card); }
+.funds-figures > div:last-child { background: var(--surface-soft); }
+.funds-figures dt { display: flex; align-items: center; gap: 7px; color: var(--text-muted); font-size: .78rem; }
+.funds-figures dt svg { flex: none; color: var(--action-primary); }
+.funds-figures dd { margin: 5px 0 0; color: var(--heading); font-size: clamp(.94rem, 2vw, 1.32rem); font-weight: 720; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.funds-summary-meta { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 8px; color: var(--text-muted); font-size: .75rem; }
+.funds-summary-meta > span:first-child { font-weight: 650; }
+.funds-note { margin: 10px 0; color: var(--text-muted); font-size: .83rem; }
+.funds-method { margin-top: 5px; color: var(--text-muted); font-size: .83rem; }
+.funds-method summary { width: fit-content; min-height: 36px; align-content: center; cursor: pointer; color: var(--action-primary); font-weight: 650; }
+.funds-method p { margin: 0 0 8px; }
+.funds-method dl { display: grid; gap: 6px; max-width: 460px; margin: 4px 0 12px; }
+.funds-method dl > div { display: flex; justify-content: space-between; gap: 16px; }
+.funds-method dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+.funds-timeline-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 24px 0 18px; }
+.funds-timeline-heading h3 { margin: 0; color: var(--heading); font-size: clamp(1.08rem, 2.4vw, 1.3rem); line-height: 1.25; }
+.funds-timeline-heading > span { color: var(--text-muted); font-size: .78rem; }
+
+.funds-timeline { --marker-size: 34px; --rail-gap: 12px; display: grid; grid-template-columns: minmax(0, 1fr); margin: 0; padding: 0; list-style: none; }
+.funds-event { position: relative; display: grid; grid-template-columns: var(--marker-size) minmax(0, 1fr); gap: var(--rail-gap); padding-bottom: 14px; }
+.funds-event:last-child { padding-bottom: 0; }
+.funds-event:not(:last-child)::before { position: absolute; inset: var(--marker-size) auto 0 calc(var(--marker-size) / 2); width: 1px; content: ''; background: var(--border-control); }
+.funds-event-marker { display: grid; place-items: center; width: var(--marker-size); height: var(--marker-size); border: 1px solid var(--border-subtle); border-radius: 50%; background: var(--surface-soft); color: var(--action-primary); }
+.funds-event[data-kind=Expense] .funds-event-marker { color: var(--on-primary); background: var(--action-primary); }
+.funds-event-card { padding: clamp(12px, 2vw, 19px); border: 1px solid var(--border-subtle); border-radius: 12px; background: var(--surface-card); }
+.funds-event-meta, .funds-event-title, .funds-event-footer { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: 12px; }
+.funds-event-meta { color: var(--text-muted); font-size: .76rem; }
+.funds-event-meta span { padding: 2px 8px; border-radius: 5px; background: var(--surface-soft); color: var(--action-primary); font-weight: 670; }
+.funds-event-title { gap: 3px 10px; margin-top: 8px; color: var(--heading); }
+.funds-event-title h3 { margin: 0; font-size: 1.03rem; line-height: 1.35; }
+.funds-event-title > strong { font-size: 1rem; font-variant-numeric: tabular-nums; }
+.funds-event-description { margin: 8px 0 0; font-size: .88rem; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+.funds-event-result { margin: 10px 0 0; padding-left: 12px; border-left: 2px solid var(--action-primary); color: var(--heading); font-size: .88rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.funds-event-photos { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.funds-event-photos figure { flex: 1 1 180px; min-width: 0; max-width: 320px; margin: 0; }
+.funds-event-photos a { display: block; border-radius: 8px; overflow: hidden; }
+.funds-event-photos img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.funds-event-photos figcaption { margin-top: 5px; color: var(--text-muted); font-size: .76rem; overflow-wrap: anywhere; }
+.funds-event a:focus-visible, .funds-method summary:focus-visible { outline: 2px solid var(--action-primary); outline-offset: 4px; }
+.funds-event-footer { gap: 6px 12px; margin-top: 12px; padding-top: 9px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font-size: .76rem; }
+.funds-event-footer a { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; color: var(--action-primary); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.funds-empty { display: flex; align-items: flex-start; gap: 12px; border: 1px dashed var(--border-control); border-radius: 12px; padding: 18px; background: var(--surface-canvas); }
+.funds-empty svg { flex: none; color: var(--action-primary); }
+.funds-empty h3 { margin: 0; font-size: 1rem; color: var(--heading); }
+.funds-empty p { margin: 5px 0 0; font-size: .85rem; color: var(--text-muted); }
+
+@media (max-width: 520px) {
+  .funds-figures { grid-template-columns: minmax(0, 1fr); }
+  .funds-figures > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .funds-figures dd { margin: 0; text-align: right; }
+  .funds-timeline { --marker-size: 28px; --rail-gap: 8px; }
+  .funds-event-marker svg { width: 14px; }
+  .funds-event-title { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .funds-event-photos { display: block; }
+  .funds-event-photos figure { max-width: none; margin-top: 12px; }
+}

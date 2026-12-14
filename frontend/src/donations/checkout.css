@@ -1,0 +1,85 @@
+.giving-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  max-width: 960px;
+  margin-inline: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.donation-dialog:has(.giving-layout) {
+  width: min(960px, calc(100% - 24px));
+  background: var(--surface-card);
+  scrollbar-gutter: auto;
+}
+.donation-dialog .giving-layout { border: 0; border-radius: 0; }
+.giving-summary {
+  min-width: 0;
+  color: var(--on-primary);
+  background: var(--action-primary);
+  overflow-wrap: anywhere;
+}
+.giving-cover { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.giving-summary-content { padding: clamp(22px, 4vw, 36px); }
+.giving-summary-label { margin-top: 14px; font-size: 13px; opacity: .88; }
+.giving-summary h2 { margin: 6px 0 20px; color: inherit; font-size: clamp(21px, 3vw, 32px); line-height: 1.2; }
+.giving-summary-facts { display: grid; gap: 14px; padding-block: 16px; border-block: 1px solid rgb(255 255 255 / 30%); }
+.giving-summary-facts dt { font-size: 12px; opacity: .88; }
+.giving-summary-facts dd { margin: 3px 0 0; font-weight: 600; }
+.giving-summary-facts > div:last-child dd { font-size: 23px; font-variant-numeric: tabular-nums; }
+.giving-security { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 13px; }
+.giving-security svg { flex-shrink: 0; }
+.giving-form-panel { min-width: 0; padding: clamp(22px, 4vw, 38px); background: var(--surface-card); }
+.donation-dialog .giving-form-panel { padding-top: 36px; }
+.giving-step { display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 650; color: var(--action-primary); }
+.giving-step span { color: var(--text-muted); font-weight: 500; }
+.giving-form-panel h1 { margin: 8px 28px 16px 0; font-size: clamp(24px, 3.5vw, 34px); line-height: 1.16; letter-spacing: -.025em; }
+.giving-form.editor-form { border: 0; background: transparent; padding: 0; margin: 16px 0 0; max-width: none; gap: 14px; }
+.giving-form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; display: grid; gap: 13px; }
+.giving-form input:not([type=checkbox]), .giving-form textarea { width: 100%; min-width: 0; }
+.giving-form input[name=amount] { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.giving-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.giving-amounts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.giving-amounts button { min-height: 42px; border: 1px solid var(--border-control); border-radius: 8px; font-weight: 600; background: var(--surface-canvas); cursor: pointer; }
+.giving-amounts button:hover { border-color: var(--action-primary); }
+.giving-amounts button[aria-pressed=true] { background: var(--surface-soft); color: var(--action-primary); border-color: var(--action-primary); }
+.giving-submit { width: 100%; }
+.giving-footnote { color: var(--text-muted); font-size: 12px; margin: 0; }
+.campaign-checkout { display: grid; gap: 8px; }
+.campaign-checkout p { margin: 0; }
+.payment-stage { max-width: 790px; }
+.payment-stage-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.payment-stage .sandbox-label { width: fit-content; margin: 0; font-size: 12px; padding: 6px 10px; }
+.payment-stage .paypal-methods { display: grid; gap: 14px; }
+.payment-stage .paypal-methods h4 { margin: 0 0 8px; }
+.payment-stage .paypal-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.payment-stage .paypal-fields > div:nth-child(-n+2) { grid-column: 1 / -1; }
+.payment-stage .paypal-fields > div > span { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 600; }
+.payment-stage .paypal-fields > div > div { border-color: var(--border-control); border-radius: 8px; }
+.payment-stage .payment-submit { width: 100%; }
+
+@media (max-width: 720px) {
+  .giving-layout { grid-template-columns: minmax(0, 1fr); }
+  .giving-cover { display: none; }
+  .giving-summary-content { padding: 20px; }
+  .donation-dialog .giving-summary-content { padding-right: 48px; }
+  .giving-summary-content > svg { display: none; }
+  .giving-summary-label { margin-top: 0; }
+  .giving-summary h2 { margin-bottom: 12px; }
+  .giving-summary-facts { grid-template-columns: minmax(0, 1fr) auto; padding-block: 9px; }
+  .giving-summary-facts > div:last-child dd { font-size: 16px; }
+  .giving-security { margin-top: 9px; font-size: 12px; }
+  .donation-dialog .giving-form-panel { padding-top: 22px; }
+}
+@media (max-width: 450px) {
+  .giving-contact, .giving-summary-facts { grid-template-columns: minmax(0, 1fr); }
+}
+.giving-amount-input { position: relative; }
+.giving-amount-input > span { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 12px; pointer-events: none; }
+.giving-amount-input input { padding-right: 56px !important; }
+.paypal-checkout-summary { display: grid; gap: 10px; padding: 14px 16px; margin-block: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-canvas); }
+.paypal-checkout-summary > div { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; }
+.paypal-checkout-summary dt { color: var(--text-muted); }
+.paypal-checkout-summary dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }

@@ -1,0 +1,1473 @@
+{
+  "database": "GiveAidDB_Development",
+  "edits": [
+    {
+      "table": "ContentPages",
+      "id": 1,
+      "fields": {
+        "Title": {
+          "before": "About us",
+          "after": "About Us"
+        },
+        "Body": {
+          "before": "Mỗi sự sẻ chia đều có thể mở ra một cơ hội mới. Give-AID là không gian để bạn tìm hiểu các tổ chức thiện nguyện, lựa chọn chiến dịch phù hợp và đồng hành với những điều mình quan tâm.\n\nChúng tôi kết nối sự quan tâm với hành động: từ cơ hội học tập cho trẻ em, chăm sóc sức khỏe và bảo vệ môi trường đến hỗ trợ những nhóm dễ bị tổn thương. Bạn có thể bắt đầu bằng việc đọc một câu chuyện, chia sẻ chiến dịch, đăng ký tham gia hoặc trải nghiệm quy trình đóng góp.\n\nMột hành trình rõ ràng\nMỗi chiến dịch có trang riêng với thông tin tổ chức, mục tiêu, thời gian hoạt động, cập nhật và lịch sử đóng góp công khai. Những khoản đã được hệ thống xác nhận mới được tính vào tiến độ gây quỹ. Người ủng hộ có thể lựa chọn ẩn tên trên danh sách công khai.\n\nĐồng hành theo cách của bạn\nKhông chỉ có quyên góp, bạn còn có thể góp thời gian, chia sẻ kỹ năng, giới thiệu một chiến dịch hoặc gửi câu hỏi để hiểu rõ hơn trước khi tham gia. Mọi sự quan tâm đều đáng được lắng nghe và hướng dẫn cụ thể.\n\nVề phiên bản bạn đang xem\nGive-AID hiện là môi trường trải nghiệm. Các hồ sơ và giao dịch có nhãn DEMO là dữ liệu mô phỏng; thanh toán dùng cổng thử nghiệm và không thu tiền thật. Một số hoạt động tham khảo có dẫn nguồn được giữ riêng, việc hiển thị không xác nhận quan hệ hợp tác hoặc quyền gây quỹ thay cho tổ chức đó.",
+          "after": "Every act of generosity can create an opportunity. Give-AID is a place to explore charitable organisations, find a campaign that matters to you and discover ways to support your community.\n\nWe connect interest with action across education, health, the environment and support for people in vulnerable situations. Start by reading a campaign story, sharing its link, registering your interest or exploring the donation process.\n\nA clear journey\nEach campaign brings together its organiser, goal, activity dates, updates and public donation history. Only payments confirmed as successful by the system contribute to fundraising progress. Donors can choose to hide their names in public listings.\n\nTake part in your own way\nYou can contribute time, share skills, introduce a campaign to a friend or ask a question before deciding to participate. Members can follow their activities and private support conversations in their accounts.\n\nAbout this version\nGive-AID currently runs as a learning environment. Records marked [Simulation] are fictional, and payments are simulated: no real money is charged. Sourced reference activities are presented separately. Their inclusion does not establish a partnership or authorise Give-AID to raise funds on behalf of the named organisation."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 2,
+      "fields": {
+        "Title": {
+          "before": "What we do",
+          "after": "What We Do"
+        },
+        "Body": {
+          "before": "Give-AID giúp việc tìm hiểu và tham gia hoạt động cộng đồng trở nên thuận tiện hơn, từ lúc bạn khám phá một nhu cầu đến khi theo dõi những thông tin được công bố về chiến dịch.\n\nKhám phá những điều bạn quan tâm\nDanh mục chiến dịch cho phép tìm theo tên, lĩnh vực và trạng thái. Mỗi chiến dịch gắn với một tổ chức và một lĩnh vực cụ thể, giúp bạn hiểu ai đứng ra tổ chức và hoạt động hướng đến mục tiêu nào.\n\nTheo dõi chiến dịch trong cùng một nơi\nTrang chi tiết tập hợp câu chuyện, lịch hoạt động, hình ảnh, tiến độ gây quỹ và các bản cập nhật đã công bố. Lịch sử đóng góp có bộ lọc và báo cáo công khai, đồng thời bảo vệ email và thông tin riêng tư của người tham gia.\n\nTạo điều kiện để cùng tham gia\nKhách có thể trải nghiệm quyên góp mà không cần tài khoản. Thành viên có thể đăng ký nguyện vọng tham gia, quản lý lịch sử của mình và trao đổi với bộ phận hỗ trợ qua hội thoại riêng. Chức năng chia sẻ giúp mở bản nháp Gmail hoặc sao chép liên kết chiến dịch.\n\nGiúp thông tin được cập nhật có trách nhiệm\nKhu vực quản trị hỗ trợ biên tập chiến dịch, công bố cập nhật, xử lý câu hỏi, duyệt đăng ký và quản lý hồ sơ đối tác. Bản nháp không hiển thị công khai. Nội dung về sử dụng quỹ chỉ được trình bày khi có dữ liệu phù hợp được công bố; nền tảng không tự tạo khoản chi hoặc chứng từ.\n\nTrong môi trường hiện tại, các giao dịch và hoạt động mang nhãn DEMO chỉ phục vụ trải nghiệm chức năng, không phải hoạt động gây quỹ hay tổ chức sự kiện thật.",
+          "after": "Give-AID helps people explore and take part in community activities, from discovering a cause to following published campaign information.\n\nExplore causes that matter to you\nFind campaigns by name, cause or status. Each campaign identifies one organising NGO and one cause so you can understand who is responsible and what the activity aims to support.\n\nFollow a campaign in one place\nCampaign pages bring together stories, dates, photos, fundraising progress and published updates. Public donation history provides search, filters and exports while protecting contact details and private account information.\n\nChoose how to participate\nGuests can explore the donation process without creating an account. Members can register their interest, view their own history and exchange private messages with support. Share opens a Gmail draft or lets you copy a public campaign link.\n\nKeep information current\nAdministrators can edit campaigns, publish updates, answer questions, review registrations and manage organisation profiles. Draft content stays private. Fund-use information should be published only when supported by suitable records; the platform does not invent expenses or receipts.\n\nActivities and transactions marked [Simulation] are for exploring the application. They are not real fundraising or events."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 3,
+      "fields": {
+        "Title": {
+          "before": "Our mission",
+          "after": "Our Mission"
+        },
+        "Body": {
+          "before": "Sứ mệnh của Give-AID là giúp sự sẻ chia trở thành một hành trình dễ tiếp cận, có thông tin rõ ràng và tôn trọng những người cùng tham gia.\n\nGần gũi để ai cũng có thể bắt đầu\nChúng tôi hướng đến trải nghiệm dễ hiểu cho cả người lần đầu tìm hiểu hoạt động thiện nguyện lẫn những người đã quen đồng hành cùng cộng đồng. Một câu chuyện được đọc kỹ, một câu hỏi được giải đáp hoặc một lời mời đúng lúc đều có thể là bước khởi đầu.\n\nRõ ràng để lựa chọn có cơ sở\nThông tin tổ chức, mục tiêu, thời gian và các cập nhật của chiến dịch cần được trình bày cùng nhau. Tiến độ chỉ phản ánh khoản đóng góp đã được hệ thống xác nhận; dữ liệu tham khảo và dữ liệu mô phỏng phải được nhận biết rõ.\n\nTôn trọng quyền riêng tư\nNgười ủng hộ được lựa chọn ẩn tên công khai. Email, hội thoại hỗ trợ và lịch sử riêng của thành viên không được dùng như nội dung quảng bá hoặc hiển thị cho tài khoản khác.\n\nĐồng hành bằng nhiều cách\nGive-AID trân trọng sự đóng góp về thời gian, kỹ năng và khả năng kết nối, bên cạnh hỗ trợ tài chính. Chúng tôi muốn mỗi người có thể tìm được cách tham gia phù hợp với hoàn cảnh và mức độ sẵn sàng của mình.",
+          "after": "Give-AID aims to make community participation accessible, informed and respectful of everyone involved.\n\nMake it easy to begin\nClear campaign information helps both newcomers and experienced supporters decide how to take part. Reading a story, asking a question or sharing a useful link can be a first step.\n\nSupport informed choices\nOrganisation details, goals, dates and published updates belong together. Fundraising progress reflects payments confirmed by the system. Reference information and fictional simulations must be clearly identified.\n\nRespect privacy\nDonors can hide their names in public history. Email addresses, support conversations and private account records are not promotional content and are not shared with other members.\n\nRecognise different contributions\nTime, skills and community connections matter alongside financial support. Give-AID helps people explore a form of participation suited to their circumstances and availability."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 4,
+      "fields": {
+        "Title": {
+          "before": "Our team",
+          "after": "Our Team"
+        },
+        "Body": {
+          "before": "Một trải nghiệm cộng đồng chu đáo cần sự phối hợp của nhiều vai trò: người chuẩn bị thông tin, người điều phối hoạt động, người hỗ trợ thành viên và người vận hành nền tảng.\n\nĐiều phối chiến dịch\nSắp xếp nội dung, theo dõi kế hoạch và chuẩn bị các bản cập nhật để người quan tâm có thể nắm được hành trình của từng chiến dịch.\n\nHỗ trợ người đồng hành\nTiếp nhận câu hỏi, hướng dẫn các bước tham gia và trao đổi trong hội thoại riêng của thành viên. Thông tin cần được giải thích dễ hiểu, phù hợp với từng tình huống.\n\nKết nối và vận hành\nPhối hợp nguyện vọng tình nguyện, duy trì trải nghiệm sử dụng và hỗ trợ công tác biên tập thông tin. Sự cẩn thận trong những việc nhỏ giúp hành trình tham gia thuận tiện hơn.\n\nDanh sách bên dưới lấy từ hồ sơ đội ngũ đã công bố trên Give-AID. Các hồ sơ có nhãn DEMO là nhân vật hư cấu để bạn trải nghiệm giao diện và quy trình quản trị, không phải nhân sự thực tế.",
+          "after": "A thoughtful community experience involves several roles: preparing information, coordinating activities, supporting members and maintaining the platform.\n\nCampaign coordination\nOrganise campaign information, follow plans and prepare updates so supporters can understand each activity.\n\nSupport for participants\nAnswer questions, explain participation steps and communicate through private member conversations. Guidance should be clear and suited to the situation.\n\nCommunity and platform operations\nCoordinate expressions of interest, maintain the application and help keep published information accurate.\n\nThe profiles below come from the published team directory. Profiles marked [Simulation] are fictional characters used to explore the interface and administration process. They do not represent actual staff. Administrator action required: add verified staff profiles before operating this website as a real service."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 5,
+      "fields": {
+        "Title": {
+          "before": "Career with us",
+          "after": "Get Involved"
+        },
+        "Body": {
+          "before": "Bạn không cần chờ đến khi có thật nhiều thời gian hay nguồn lực mới có thể bắt đầu. Give-AID giúp bạn tìm một cách đồng hành phù hợp, từ tìm hiểu chiến dịch đến đăng ký góp sức.\n\nTham gia một hoạt động\nMở danh sách chiến dịch, đọc mục tiêu và lịch hoạt động, sau đó chọn Register Your Interest ở chương trình còn nhận đăng ký. Khi đăng nhập, bạn có thể gửi nguyện vọng và lời nhắn về khả năng hỗ trợ; trạng thái xét duyệt được lưu trong Đăng ký của tôi.\n\nChia sẻ thời gian và kỹ năng\nBạn có thể nêu những công việc mình quan tâm như chuẩn bị học liệu, sắp xếp vật dụng, hỗ trợ tổ chức hoặc kết nối cộng đồng. Việc tiếp nhận và phân công cần được người điều phối trao đổi, xác nhận phù hợp với chương trình.\n\nMời thêm một người đồng hành\nTại trang chiến dịch, chọn Chia sẻ rồi Mời qua Gmail hoặc Sao chép liên kết. Khi Gmail mở, bạn tự chọn người nhận và bấm Gửi. Hãy chia sẻ đúng thông tin đã công bố và tôn trọng lựa chọn của người nhận.\n\nTrao đổi trước khi quyết định\nNếu cần làm rõ điều kiện tham gia hoặc có ý tưởng hợp tác, hãy gửi câu hỏi trong tài khoản. Bộ phận hỗ trợ có thể trả lời ngay trong hội thoại để bạn xem lại khi cần.\n\nCác chương trình DEMO hiện không tổ chức sự kiện thật. Trang này giới thiệu cách tham gia trên nền tảng; không phải thông báo tuyển dụng hoặc cam kết tiếp nhận mọi đăng ký.",
+          "after": "You can begin with the time and resources available to you. Explore a campaign, read its goals and activity dates, and decide whether you would like to learn more.\n\nRegister your interest\nSelect Register Your Interest on a campaign that is still accepting registrations. Sign in to describe your interests and the support you can offer. Review decisions appear under My Activities.\n\nShare time and skills\nExplain the tasks you would like to help with, such as preparing learning materials, organising supplies or supporting an activity. The coordinator must confirm arrangements and responsibilities for the campaign.\n\nInvite a friend\nOn a campaign page, select Share, then Invite via Gmail or Copy Link. In Gmail, choose the recipient and select Send yourself. Share published information accurately and respect the recipient's choice.\n\nAsk before deciding\nUse My Questions in your account to ask about participation or suggest a collaboration. You can return to the private conversation to read replies.\n\nSimulation campaigns do not run real events. This page explains how to participate through the platform; it is not a job advertisement or a promise that every application will be accepted. Administrator action required: publish verified opportunities and eligibility details when available."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 6,
+      "fields": {
+        "Title": {
+          "before": "Our achievements",
+          "after": "Our Achievements"
+        },
+        "Body": {
+          "before": "Với Give-AID, một dấu mốc có ý nghĩa bắt đầu từ việc người đồng hành có thể hiểu thông tin, thực hiện đúng các bước và theo dõi lại hành trình của mình.\n\nMột luồng trải nghiệm xuyên suốt\nNền tảng hiện có danh sách chiến dịch, trang chi tiết, quy trình đóng góp, lịch sử tài khoản và các bản cập nhật công khai. Những phần này dùng cùng dữ liệu chiến dịch, giúp thông tin được nối tiếp từ lúc khám phá đến sau khi hoàn tất thao tác.\n\nCông khai đi cùng bảo vệ riêng tư\nLịch sử đóng góp hỗ trợ tìm kiếm, lọc và xuất báo cáo công khai. Người ẩn danh không bị hiển thị tên thật; thông tin liên hệ và hội thoại riêng không nằm trong báo cáo công khai.\n\nThêm nhiều cách để đồng hành\nĐăng ký tình nguyện, gửi câu hỏi và chia sẻ qua Gmail tạo thêm lựa chọn bên cạnh đóng góp tài chính. Khu vực quản trị cho phép theo dõi và xử lý các tương tác đó.\n\nGhi nhận đúng mức những gì đã có\nĐây là các khả năng đã triển khai của sản phẩm, không phải số liệu về tác động xã hội. Số tiền trong dữ liệu DEMO là thanh toán giả lập, không được dùng để tuyên bố số người đã được hỗ trợ, công trình đã hoàn thành hay khoản tài trợ thực tế. Kết quả hoạt động chỉ nên công bố cùng nguồn và minh chứng phù hợp.",
+          "after": "Give-AID currently provides a connected application experience for discovering campaigns, exploring donations and following published information.\n\nA connected journey\nCampaign listings, detail pages, donation steps, account history and public updates use the same campaign records.\n\nPublic information with privacy protection\nDonation history supports search, filters and public exports. Anonymous donors' names stay hidden, and public exports do not include private contact details or support conversations.\n\nMore ways to participate\nMembers can register their interest, ask questions and share a campaign through Gmail. Administrators can review these interactions through the existing management tools.\n\nDescribe results accurately\nThese are product capabilities, not claims of social impact. Amounts in simulation records come from simulated payments and must not be presented as real funds raised, people helped or completed projects. Administrator action required: provide verified outcomes, dates and supporting sources before publishing impact claims."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 7,
+      "fields": {
+        "Title": {
+          "before": "Our supporters",
+          "after": "Our Supporters"
+        },
+        "Body": {
+          "before": "Một hành trình cộng đồng có thể được tiếp sức bằng nhiều nguồn lực: kiến thức, thời gian, vật dụng, khả năng tổ chức và sự kết nối giữa con người với nhau.\n\nNhững cách đồng hành\nTrong một chiến dịch, người tham gia có thể hỗ trợ truyền thông, chuẩn bị học liệu, vận chuyển, tư vấn chuyên môn hoặc tổ chức hoạt động. Vai trò, phạm vi và hình thức phối hợp cần được các bên trao đổi và xác nhận trước khi công bố.\n\nGhi nhận sự đóng góp với sự tôn trọng\nGive-AID phân biệt hồ sơ tổ chức, hồ sơ đối tác và lịch sử của người ủng hộ. Việc xuất hiện trong danh mục tham khảo không tự động tạo quan hệ hợp tác; lựa chọn ẩn danh của người đóng góp vẫn được bảo vệ.\n\nCác hồ sơ đồng hành\nDanh sách bên dưới lấy từ dữ liệu đối tác đã được quản trị công bố. Trong phiên bản trải nghiệm, những đơn vị có nhãn DEMO và logo minh họa là hư cấu, giúp bạn xem cách trình bày và quản lý hồ sơ. Không có xác nhận tài trợ hay hợp tác thật từ các đơn vị này.\n\nNếu bạn muốn tìm hiểu cách kết nối trên Give-AID, hãy đọc một chiến dịch phù hợp và gửi câu hỏi trong tài khoản để được trao đổi cụ thể.",
+          "after": "Community activities can be supported through knowledge, time, supplies, coordination and personal connections.\n\nWays to contribute\nParticipants may help with communication, learning materials, transport, professional advice or organising an activity. Roles and arrangements need to be discussed and confirmed before they are announced.\n\nRecognise support respectfully\nGive-AID keeps NGO profiles, partner profiles and donor history separate. A reference listing does not create a partnership, and donors' anonymity choices remain protected.\n\nPublished supporter profiles\nThe list below comes from partner records published by an administrator. Profiles marked [Simulation] and their illustrative logos are fictional. They show how profiles are displayed and managed; they do not confirm real sponsorship or collaboration.\n\nAdministrator action required: add approved partner names, descriptions, logos and website links after the organisations have confirmed the relationship."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 8,
+      "fields": {
+        "Title": {
+          "before": "Read About us",
+          "after": "Read About Us"
+        },
+        "Body": {
+          "before": "Give-AID được xây dựng quanh một ý tưởng giản dị: khi thông tin rõ ràng và cách tham gia thuận tiện, sự quan tâm có nhiều cơ hội trở thành hành động.\n\nBắt đầu bằng việc tìm hiểu\nMỗi chiến dịch là một điểm bắt đầu để bạn đọc câu chuyện, tìm hiểu tổ chức, xem mục tiêu và đặt câu hỏi. Chúng tôi khuyến khích bạn dành thời gian kiểm tra thông tin trước khi quyết định tham gia.\n\nMột nơi để theo dõi hành trình\nCác tab Story, Updates và Donations giúp bạn quay lại những nội dung đã công bố. Khi đăng nhập, lịch sử đóng góp, đăng ký và hội thoại hỗ trợ được giữ trong khu vực cá nhân. Việc chia sẻ chiến dịch luôn gắn với đúng liên kết công khai của chiến dịch đó.\n\nMinh bạch về phiên bản hiện tại\nGive-AID đang được hoàn thiện trong môi trường trải nghiệm. Dữ liệu có nhãn DEMO, nhân vật hư cấu và cổng thanh toán Mock giúp kiểm tra đầy đủ thao tác mà không phát sinh tiền thật. Các hồ sơ hoặc hoạt động tham khảo có nguồn không phải tuyên bố Give-AID đại diện hay hợp tác với tổ chức được nhắc đến.\n\nTiếp tục khám phá\nBạn có thể bắt đầu từ What We Do để hiểu các chức năng, Our Mission để đọc định hướng, Our Team và Our Supporters để xem hồ sơ được công bố, hoặc Get Involved để tìm cách tham gia. Nếu có điều cần giải đáp, hãy sử dụng mục câu hỏi trong tài khoản để trao đổi và theo dõi phản hồi.",
+          "after": "Give-AID is built around a simple idea: clear information and accessible participation can help people turn interest into action.\n\nBegin by learning\nRead a campaign's story, learn about its organising NGO, review its goals and ask questions. Take time to check the published information before deciding to participate.\n\nFollow the journey\nThe Story, Updates and Donations tabs bring published campaign information together. Signed-in members can view their own donation history, registrations and private support conversations. Sharing always uses the selected campaign's public URL.\n\nAbout the current environment\nGive-AID is a learning application. Records marked [Simulation], fictional profiles and simulated payments allow its workflows to be explored without real money. Sourced reference activities do not mean that Give-AID represents or partners with the organisations mentioned.\n\nExplore further\nVisit What We Do for platform features, Our Mission for its aims, Our Team and Our Supporters for published profiles, or Get Involved for participation guidance. Use My Questions in your account to ask for help and follow the reply."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 9,
+      "fields": {
+        "Body": {
+          "before": "Nội dung mẫu — hướng dẫn sử dụng và gửi câu hỏi hỗ trợ.",
+          "after": "How do I donate?\nOpen a campaign and select Donate Now, or use Donate to choose a campaign or cause. Enter your name, contact email and amount, then continue to the simulated payment step. This version does not charge real money. Use only the test cards listed on the payment screen.\n\nDo I need an account?\nGuests can donate without signing in. Keep the private donation link: guest donations do not appear automatically in an account, even if the email address matches. Members can view their own donations under My Donations.\n\nCan I hide my name?\nSelect the option to hide your name from the public donation history. The donor contact details remain available only to authorised administrators and the person with access to the donation.\n\nHow do I invite someone?\nSelect Share on a campaign page, then Invite via Gmail or Copy Link. Gmail opens a draft with the campaign title and public URL. Choose your recipient and send it in Gmail. Opening the draft does not confirm that an email was sent.\n\nHow do I participate or ask for help?\nSign in and select Register Your Interest on an eligible campaign. View decisions under My Activities. Use My Questions for a private support conversation.\n\nWhat if a payment result is pending?\nKeep the existing donation and select Check Result. Wait for the server to confirm the outcome before creating another payment attempt. Only confirmed successful payments contribute to the displayed totals.\n\nWhere can I find campaign updates?\nOpen a campaign and select Updates to read published progress reports and results. Draft updates are not visible on the public website."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 10,
+      "fields": {
+        "Body": {
+          "before": "Nội dung mẫu — thông tin liên hệ được cấu hình tại SiteSettings.",
+          "after": "For help using Give-AID, sign in and open My Questions to start a private support conversation. You can return to the same conversation to read replies or provide more information.\n\nBefore asking about a campaign, read its story, dates and published updates. Include the campaign title when explaining your question. Do not include passwords, payment card details or private donation access links in your message.\n\nAdministrator action required: the official contact email, telephone number and postal address have not been verified. Add approved contact details under Administration → Website Settings before using this website as a real service. An address ending in .invalid is reserved for testing and cannot receive email."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 11,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Hướng dẫn trải nghiệm Give-AID",
+          "after": "Give-AID Simulation Guide"
+        },
+        "Body": {
+          "before": "Đây là bộ dữ liệu mô phỏng trên môi trường local.\n\n1. Mở Campaigns, tìm DEMO và chọn chiến dịch đang diễn ra hoặc sắp diễn ra.\n2. Đọc Story, Updates, Donations. Fund Utilization chỉ hiển thị khi module có dữ liệu công khai; bộ demo không giả lập chứng từ.\n3. Chọn Donate, nhập thông tin và dùng thẻ mẫu 4242 theo hướng dẫn để trải nghiệm backend xác nhận. Không có tiền thật.\n4. Đăng nhập tài khoản demo để xem lịch sử, đăng ký tình nguyện, gửi câu hỏi và chia sẻ qua Gmail.\n5. Tài khoản quản trị demo có thể xem và xử lý câu hỏi, đăng ký, chiến dịch và đối tác.\n\nTất cả tên người, tổ chức, đối tác và kết quả có nhãn DEMO đều hư cấu. Những hoạt động tham khảo có nguồn đã nhập trước đây được giữ nguyên. Không gửi email tự động.",
+          "after": "This local learning environment contains fictional simulation records.\n\n1. Open Campaigns and choose an upcoming or ongoing activity marked [Simulation].\n2. Read Story, Updates and Donations. Fund Utilization shows only available published information; this environment does not invent expenses or receipts.\n3. Select Donate Now and use the listed test card beginning with 4242 to explore server-confirmed simulated payment. No real money is charged.\n4. Sign in with a learning account to view your history, register your interest, ask questions or share a campaign through Gmail.\n5. An administrator can review questions, registrations, campaigns and partner profiles.\n\nPeople, organisations, partners and outcomes in simulation records are fictional. Sourced reference activities remain separate. Opening a Gmail draft does not send an email."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 1,
+      "fields": {
+        "Name": {
+          "before": "Trẻ em",
+          "after": "Children"
+        },
+        "Description": {
+          "before": "Hỗ trợ chăm sóc và bảo vệ trẻ em.",
+          "after": "Care and protection for children."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 2,
+      "fields": {
+        "Name": {
+          "before": "Người khuyết tật",
+          "after": "People with Disabilities"
+        },
+        "Description": {
+          "before": "Hỗ trợ tiếp cận dịch vụ và hòa nhập cộng đồng.",
+          "after": "Accessible services and inclusion in community life."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 3,
+      "fields": {
+        "Name": {
+          "before": "Giáo dục",
+          "after": "Education"
+        },
+        "Description": {
+          "before": "Học bổng, dụng cụ học tập và cơ hội học tập.",
+          "after": "Scholarships, learning materials and educational opportunities."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 4,
+      "fields": {
+        "Name": {
+          "before": "Người cao tuổi",
+          "after": "Older People"
+        },
+        "Description": {
+          "before": "Chăm sóc và hỗ trợ người cao tuổi.",
+          "after": "Care and support for older people."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 5,
+      "fields": {
+        "Name": {
+          "before": "Việc làm",
+          "after": "Employment"
+        },
+        "Description": {
+          "before": "Đào tạo kỹ năng và hỗ trợ sinh kế.",
+          "after": "Skills training and livelihood support."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 6,
+      "fields": {
+        "Name": {
+          "before": "Môi trường",
+          "after": "Environment"
+        },
+        "Description": {
+          "before": "Bảo vệ môi trường và phát triển bền vững.",
+          "after": "Environmental protection and sustainable development."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 7,
+      "fields": {
+        "Name": {
+          "before": "Sức khỏe",
+          "after": "Health"
+        },
+        "Description": {
+          "before": "Hỗ trợ chăm sóc sức khỏe cộng đồng.",
+          "after": "Community health care and support."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 8,
+      "fields": {
+        "Name": {
+          "before": "Phụ nữ",
+          "after": "Women"
+        },
+        "Description": {
+          "before": "Hỗ trợ sức khỏe, sinh kế và cơ hội cho phụ nữ.",
+          "after": "Health, livelihoods and opportunities for women."
+        }
+      }
+    },
+    {
+      "table": "Causes",
+      "id": 9,
+      "fields": {
+        "Name": {
+          "before": "Thanh niên",
+          "after": "Youth"
+        },
+        "Description": {
+          "before": "Phát triển kỹ năng và hoạt động cộng đồng cho thanh niên.",
+          "after": "Skills development and community activities for young people."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 1,
+      "fields": {
+        "Name": {
+          "before": "NGO Giáo dục Mẫu",
+          "after": "[Simulation] Education NGO"
+        },
+        "Description": {
+          "before": "Tổ chức minh họa phục vụ phát triển và kiểm thử, không phải hồ sơ NGO thật.",
+          "after": "Fictional organisation for development and testing. This is not a real NGO profile."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 2,
+      "fields": {
+        "Name": {
+          "before": "NGO Sức khỏe Mẫu",
+          "after": "[Simulation] Community Health NGO"
+        },
+        "Description": {
+          "before": "Tổ chức minh họa phục vụ phát triển và kiểm thử, không phải hồ sơ NGO thật.",
+          "after": "Fictional organisation for development and testing. This is not a real NGO profile."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 3,
+      "fields": {
+        "Description": {
+          "before": "Tổ chức hỗ trợ cơ hội giáo dục cho trẻ em và thanh niên có hoàn cảnh khó khăn tại Việt Nam. Hồ sơ tham khảo từ website chính thức; việc hiển thị không xác nhận quan hệ đối tác với Give-AID. Nguồn: https://www.saigonchildren.com/what-we-do/child-development-scholarship-programme/",
+          "after": "An organisation supporting educational opportunities for disadvantaged children and young people in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.saigonchildren.com/what-we-do/child-development-scholarship-programme/"
+        },
+        "Address": {
+          "before": "TP. Hồ Chí Minh, Việt Nam",
+          "after": "Ho Chi Minh City, Vietnam"
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 4,
+      "fields": {
+        "Description": {
+          "before": "Tổ chức hỗ trợ trẻ em và gia đình dễ bị tổn thương tại Việt Nam. Hồ sơ tham khảo từ website chính thức; việc hiển thị không xác nhận quan hệ đối tác với Give-AID. Nguồn: https://www.bluedragon.org/",
+          "after": "An organisation supporting vulnerable children and families in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.bluedragon.org/"
+        },
+        "Address": {
+          "before": "Hà Nội, Việt Nam",
+          "after": "Hà Nội, Vietnam"
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 5,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Quỹ Đồng Hành",
+          "after": "[Simulation] Quỹ Đồng Hành"
+        },
+        "Description": {
+          "before": "Tổ chức hư cấu thuộc bộ dữ liệu demo Give-AID. Dùng thử quyên góp giả lập, đăng ký tình nguyện và hỏi đáp; không đại diện pháp nhân hay hoạt động gây quỹ thật.",
+          "after": "Fictional organisation in the Give-AID learning environment. It supports simulated donation, registration and question workflows. It does not represent a legal entity or real fundraising."
+        },
+        "Address": {
+          "before": "Không gian trải nghiệm Give-AID — dữ liệu demo",
+          "after": "Give-AID learning environment — fictional location"
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 6,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Trung tâm Mầm Xanh",
+          "after": "[Simulation] Trung tâm Mầm Xanh"
+        },
+        "Description": {
+          "before": "Tổ chức hư cấu thuộc bộ dữ liệu demo Give-AID. Dùng thử quyên góp giả lập, đăng ký tình nguyện và hỏi đáp; không đại diện pháp nhân hay hoạt động gây quỹ thật.",
+          "after": "Fictional organisation in the Give-AID learning environment. It supports simulated donation, registration and question workflows. It does not represent a legal entity or real fundraising."
+        },
+        "Address": {
+          "before": "Không gian trải nghiệm Give-AID — dữ liệu demo",
+          "after": "Give-AID learning environment — fictional location"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 1,
+      "fields": {
+        "Title": {
+          "before": "Tiếp bước đến trường — chương trình mẫu",
+          "after": "[Simulation] Back to School"
+        },
+        "Description": {
+          "before": "Dữ liệu minh họa: hỗ trợ học tập. Chưa phát sinh quyên góp hay kết quả thực tế.",
+          "after": "Fictional education activity for exploring Give-AID. This entry does not describe verified donations or real-world outcomes."
+        },
+        "Location": {
+          "before": "Địa điểm minh họa",
+          "after": "Illustrative location"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 2,
+      "fields": {
+        "Title": {
+          "before": "Sức khỏe cộng đồng — chương trình mẫu",
+          "after": "[Simulation] Community Health"
+        },
+        "Description": {
+          "before": "Dữ liệu minh họa: hoạt động chăm sóc sức khỏe. Chưa có giao dịch thực tế.",
+          "after": "Fictional community health activity for exploring Give-AID. This entry does not describe verified donations or real-world outcomes."
+        },
+        "Location": {
+          "before": "Địa điểm minh họa",
+          "after": "Illustrative location"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 3,
+      "fields": {
+        "Title": {
+          "before": "Kỹ năng nghề nghiệp cho thanh niên — saigonchildren 2024",
+          "after": "Getting Ready For Work — saigonchildren 2024"
+        },
+        "Description": {
+          "before": "Chương trình Getting Ready For Work giúp thanh niên có hoàn cảnh khó khăn học nghề, phát triển kỹ năng xã hội và chuẩn bị tìm việc. Báo cáo năm 2024 của saigonchildren ghi nhận hoạt động đào tạo nghề tại các trường đối tác và lớp kỹ năng ở Trường Thăng Long.\n\nMục này giới thiệu kỳ báo cáo năm 2024; khoảng ngày hiển thị là kỳ báo cáo, không phải lịch tuyển sinh hiện tại.\n\nTư liệu tham khảo từ nguồn công khai. Give-AID không phải đơn vị tổ chức và không tiếp nhận quyên góp cho mục này. Ảnh có chú thích là ảnh minh họa, không phải ảnh chứng thực của chương trình.\n\nNguồn: https://www.saigonchildren.com/wp-content/uploads/2025/07/EN-Annual-Report-2024.pdf\nTìm hiểu chương trình: https://www.saigonchildren.com/what-we-do/getting-ready-for-work/\n\nNguồn ảnh: https://www.pexels.com/photo/culinary-students-in-training-kitchen-37138035/",
+          "after": "The Getting Ready For Work programme helps disadvantaged young people learn vocational and social skills and prepare for employment. The saigonchildren 2024 annual report describes vocational training at partner schools and skills classes at Thăng Long School.\n\nThis entry covers the 2024 reporting period. Its displayed date range is a reporting period, not a current enrolment schedule.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.saigonchildren.com/wp-content/uploads/2025/07/EN-Annual-Report-2024.pdf\nLearn about the programme: https://www.saigonchildren.com/what-we-do/getting-ready-for-work/\n\nPhoto sources: https://www.pexels.com/photo/culinary-students-in-training-kitchen-37138035/"
+        },
+        "Location": {
+          "before": "TP. Hồ Chí Minh, Việt Nam",
+          "after": "Ho Chi Minh City, Vietnam"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 4,
+      "fields": {
+        "Title": {
+          "before": "Phòng học mới tại Trường Phương Ninh — 2025",
+          "after": "New Classrooms at Phương Ninh School — 2025"
+        },
+        "Description": {
+          "before": "Ngày 20/05/2025, BASF Việt Nam cùng các đối tác bàn giao bốn phòng học và một sân chơi cho Trường Tiểu học và THCS Phương Ninh. Theo thông cáo của BASF, công trình phục vụ khoảng 150 học sinh mỗi năm và thuộc chương trình cải thiện môi trường học tập phối hợp với Saigon Children’s Charity.\n\nTư liệu tham khảo từ nguồn công khai. Give-AID không phải đơn vị tổ chức và không tiếp nhận quyên góp cho mục này. Ảnh có chú thích là ảnh minh họa, không phải ảnh chứng thực của chương trình.\n\nNguồn: https://www.basf.com/vn/en/media/news-releases/vn/2025/05/vn-25-55\n\nNguồn ảnh: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+          "after": "On 20 May 2025, BASF Vietnam and its partners handed over four classrooms and a playground at Phương Ninh Primary and Secondary School. According to the BASF announcement, the facilities serve about 150 students each year and form part of a learning-environment improvement programme delivered with Saigon Children’s Charity.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/en/media/news-releases/vn/2025/05/vn-25-55\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/"
+        },
+        "Location": {
+          "before": "Phụng Hiệp, Hậu Giang, Việt Nam",
+          "after": "Phụng Hiệp, Hậu Giang, Vietnam"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 5,
+      "fields": {
+        "Title": {
+          "before": "Blue Dragon Walk 2025 — bước chân vì trẻ em",
+          "after": "Blue Dragon Walk 2025 — Walking for Children"
+        },
+        "Description": {
+          "before": "Blue Dragon công bố hoạt động đi bộ cộng đồng ngày 14/09/2025, với người tham gia tại nhiều thành phố. Hoạt động kết nối cộng đồng để hỗ trợ trẻ em và gia đình dễ bị tổn thương tại Việt Nam. Bài tổng kết được tổ chức đăng ngày 17/09/2025.\n\nTư liệu tham khảo từ nguồn công khai. Give-AID không phải đơn vị tổ chức và không tiếp nhận quyên góp cho mục này. Ảnh có chú thích là ảnh minh họa, không phải ảnh chứng thực của chương trình.\n\nNguồn: https://www.bluedragon.org/latest-news/the-blue-dragon-walk-has-been-a-huge-success-and-its-still-going/\n\nNguồn ảnh: https://www.pexels.com/photo/people-walking-on-the-street-9687163/",
+          "after": "Blue Dragon announced a community walk on 14 September 2025, with participants in several cities. The activity brought people together to support vulnerable children and families in Vietnam. The organisation published its recap on 17 September 2025.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.bluedragon.org/latest-news/the-blue-dragon-walk-has-been-a-huge-success-and-its-still-going/\n\nPhoto sources: https://www.pexels.com/photo/people-walking-on-the-street-9687163/"
+        },
+        "Location": {
+          "before": "Hoạt động cộng đồng tại nhiều quốc gia",
+          "after": "Community activities in several countries"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 6,
+      "fields": {
+        "Title": {
+          "before": "Lớp học và sân chơi mới tại Mẫu giáo Ba Chúc — 2026",
+          "after": "New Classroom and Playground at Ba Chúc Kindergarten — 2026"
+        },
+        "Description": {
+          "before": "Ngày 19/03/2026, một phòng học và sân chơi mới được khánh thành tại Trường Mẫu giáo Ba Chúc. Thông cáo của BASF cho biết dự án do saigonchildren điều phối, hướng tới môi trường học tập an toàn cho khoảng 40 trẻ. Đây là công trình hỗ trợ trường học thứ chín trong chương trình của BASF và các đối tác.\n\nTư liệu tham khảo từ nguồn công khai. Give-AID không phải đơn vị tổ chức và không tiếp nhận quyên góp cho mục này. Ảnh có chú thích là ảnh minh họa, không phải ảnh chứng thực của chương trình.\n\nNguồn: https://www.basf.com/vn/vi/media/news-releases/vn/2026/03/vn-26-29\n\nNguồn ảnh: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+          "after": "On 19 March 2026, a new classroom and playground opened at Ba Chúc Kindergarten. The BASF announcement states that saigonchildren coordinated the project to provide a safe learning environment for about 40 children. It is the ninth school-support project in the programme run by BASF and its partners.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/vi/media/news-releases/vn/2026/03/vn-26-29\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/"
+        },
+        "Location": {
+          "before": "Ba Chúc, An Giang, Việt Nam",
+          "after": "Ba Chúc, An Giang, Vietnam"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 7,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cặp sách đến trường",
+          "after": "[Simulation] School Bags for Children"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Cặp sách đến trường. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 60,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — School Bags for Children. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 60,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 8,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Khám sức khỏe cộng đồng",
+          "after": "[Simulation] Community Health Checks"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Khám sức khỏe cộng đồng. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 45,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — Community Health Checks. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 45,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 9,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bữa ăn đủ chất cho em",
+          "after": "[Simulation] Nutritious Meals for Children"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Bữa ăn đủ chất cho em. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 40,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — Nutritious Meals for Children. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 40,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 10,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Mầm xanh khu phố",
+          "after": "[Simulation] A Greener Neighbourhood"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Mầm xanh khu phố. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 25,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — A Greener Neighbourhood. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 25,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 11,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Tình nguyện cuối tuần",
+          "after": "[Simulation] Weekend Volunteering"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Tình nguyện cuối tuần. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 30,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — Weekend Volunteering. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 30,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 12,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Không gian học tập hòa nhập",
+          "after": "[Simulation] Inclusive Learning Spaces"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Không gian học tập hòa nhập. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 80,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — Inclusive Learning Spaces. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 80,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 13,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Tết ấm cho người cao tuổi",
+          "after": "[Simulation] A Warm Tết for Older People"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Tết ấm cho người cao tuổi. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 20,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — A Warm Tết for Older People. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 20,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 14,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Kỹ năng số cho phụ nữ",
+          "after": "[Simulation] Digital Skills for Women"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Kỹ năng số cho phụ nữ. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 35,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — Digital Skills for Women. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 35,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 15,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Ngày hội việc làm",
+          "after": "[Simulation] Community Careers Day"
+        },
+        "Description": {
+          "before": "DỮ LIỆU DEMO — Ngày hội việc làm. Đây là chiến dịch hư cấu để trải nghiệm toàn bộ luồng Give-AID; các khoản đóng góp dùng cổng Mock và không thu tiền thật.\n\nMục tiêu mô phỏng: kết nối 100 người đồng hành, chuẩn bị nguồn lực và tổ chức hoạt động cộng đồng an toàn.\n\nKế hoạch: khảo sát nhu cầu; công bố danh sách hạng mục; tiếp nhận đăng ký; chuẩn bị vật dụng; triển khai và tổng kết. Dự toán mô phỏng 50,000,000 VND, dự kiến 70% vật dụng, 20% tổ chức và 10% vận chuyển. Đây là kế hoạch, không phải khoản chi đã phát sinh hoặc chứng từ.\n\nBạn có thể thử ủng hộ công khai/ẩn danh, xem lịch sử, chia sẻ qua Gmail, đăng ký tình nguyện và gửi câu hỏi trong tài khoản. Ảnh Pexels chỉ minh họa, không phải ảnh của hoạt động này.",
+          "after": "SIMULATED ACTIVITY — Community Careers Day. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 50,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Location": {
+          "before": "Địa điểm mô phỏng — không tổ chức sự kiện thật",
+          "after": "Fictional location — no real event is scheduled"
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 1,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 2,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 3,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 4,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 5,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 6,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 7,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 8,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 9,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 10,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 11,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 12,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 13,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 14,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 15,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 16,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 17,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 18,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 19,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 20,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Tổng kết trải nghiệm",
+          "after": "[Simulation] Workflow Review"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 21,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 22,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 23,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 24,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 25,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Công bố kế hoạch và nhu cầu",
+          "after": "[Simulation] Plan and Resource Needs"
+        },
+        "Content": {
+          "before": "Kế hoạch mô phỏng đã sẵn sàng. Thành viên có thể thử đăng ký, xem thông tin chiến dịch và trao đổi với quản trị. Không có hoạt động hoặc giao nhận thực tế.",
+          "after": "The illustrative plan is ready. Members can explore registration, read campaign information and contact the administrator. No real activity or delivery has taken place."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 26,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Cập nhật công tác chuẩn bị",
+          "after": "[Simulation] Preparation Update"
+        },
+        "Content": {
+          "before": "Bản cập nhật dùng thử của quản trị demo. Danh sách tham gia và khoản đóng góp được lưu bằng chức năng hiện có. Không có tiền thật, chi tiêu hay chứng từ được xác nhận.",
+          "after": "A fictional update for exploring the administration workflow. Registrations and simulated donations are stored through the existing features. No real funds, expenditure or supporting receipts have been verified."
+        }
+      }
+    },
+    {
+      "table": "ProgrammeUpdates",
+      "id": 27,
+      "fields": {
+        "Title": {
+          "before": "[DEMO] Bản nháp nội bộ chưa công bố",
+          "after": "[Simulation] Unpublished Internal Draft"
+        },
+        "Content": {
+          "before": "Nội dung demo kiểm tra quyền truy cập. Public không được nhìn thấy bản nháp này.",
+          "after": "Fictional content for checking draft access. This draft must not be visible publicly. Administrator action required: add a verified update before publication."
+        }
+      }
+    },
+    {
+      "table": "Partners",
+      "id": 1,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Nhà sách An Nhiên",
+          "after": "[Simulation] Nhà sách An Nhiên"
+        },
+        "Description": {
+          "before": "Đối tác hư cấu trong bộ dữ liệu demo. Vai trò mô phỏng: Sách và dụng cụ học tập. Không xác nhận tài trợ, hợp tác hay đóng góp thật. Logo minh họa được tạo riêng cho demo.",
+          "after": "Fictional partner in the Give-AID learning environment. Illustrative role: Books and learning materials. This profile does not confirm real sponsorship, collaboration or contributions. Its logo was created for illustration."
+        }
+      }
+    },
+    {
+      "table": "Partners",
+      "id": 2,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Nhịp Cầu Logistics",
+          "after": "[Simulation] Nhịp Cầu Logistics"
+        },
+        "Description": {
+          "before": "Đối tác hư cấu trong bộ dữ liệu demo. Vai trò mô phỏng: Vận chuyển vật dụng. Không xác nhận tài trợ, hợp tác hay đóng góp thật. Logo minh họa được tạo riêng cho demo.",
+          "after": "Fictional partner in the Give-AID learning environment. Illustrative role: Transport of supplies. This profile does not confirm real sponsorship, collaboration or contributions. Its logo was created for illustration."
+        }
+      }
+    },
+    {
+      "table": "Partners",
+      "id": 3,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Phòng khám Sống Lành",
+          "after": "[Simulation] Phòng khám Sống Lành"
+        },
+        "Description": {
+          "before": "Đối tác hư cấu trong bộ dữ liệu demo. Vai trò mô phỏng: Tư vấn sức khỏe. Không xác nhận tài trợ, hợp tác hay đóng góp thật. Logo minh họa được tạo riêng cho demo.",
+          "after": "Fictional partner in the Give-AID learning environment. Illustrative role: Health guidance. This profile does not confirm real sponsorship, collaboration or contributions. Its logo was created for illustration."
+        }
+      }
+    },
+    {
+      "table": "Partners",
+      "id": 4,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Hạt Mầm Tech",
+          "after": "[Simulation] Hạt Mầm Tech"
+        },
+        "Description": {
+          "before": "Đối tác hư cấu trong bộ dữ liệu demo. Vai trò mô phỏng: Hỗ trợ kỹ thuật số. Không xác nhận tài trợ, hợp tác hay đóng góp thật. Logo minh họa được tạo riêng cho demo.",
+          "after": "Fictional partner in the Give-AID learning environment. Illustrative role: Digital support. This profile does not confirm real sponsorship, collaboration or contributions. Its logo was created for illustration."
+        }
+      }
+    },
+    {
+      "table": "Partners",
+      "id": 5,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Cộng đồng Đồng Hành",
+          "after": "[Simulation] Cộng đồng Đồng Hành"
+        },
+        "Description": {
+          "before": "Đối tác hư cấu trong bộ dữ liệu demo. Vai trò mô phỏng: Tình nguyện viên. Không xác nhận tài trợ, hợp tác hay đóng góp thật. Logo minh họa được tạo riêng cho demo.",
+          "after": "Fictional partner in the Give-AID learning environment. Illustrative role: Volunteers. This profile does not confirm real sponsorship, collaboration or contributions. Its logo was created for illustration."
+        }
+      }
+    },
+    {
+      "table": "Partners",
+      "id": 6,
+      "fields": {
+        "Name": {
+          "before": "[DEMO] Xưởng Mầm Xanh",
+          "after": "[Simulation] Xưởng Mầm Xanh"
+        },
+        "Description": {
+          "before": "Đối tác hư cấu trong bộ dữ liệu demo. Vai trò mô phỏng: Vật dụng tái sử dụng. Không xác nhận tài trợ, hợp tác hay đóng góp thật. Logo minh họa được tạo riêng cho demo.",
+          "after": "Fictional partner in the Give-AID learning environment. Illustrative role: Reusable supplies. This profile does not confirm real sponsorship, collaboration or contributions. Its logo was created for illustration."
+        }
+      }
+    },
+    {
+      "table": "TeamMembers",
+      "id": 1,
+      "fields": {
+        "FullName": {
+          "before": "[DEMO] Minh Hằng",
+          "after": "[Simulation] Minh Hằng"
+        },
+        "Position": {
+          "before": "Điều phối chiến dịch (demo)",
+          "after": "Campaign Coordinator (fictional)"
+        },
+        "Bio": {
+          "before": "Hồ sơ hư cấu để xem bố cục đội ngũ và thử chức năng quản trị; không phải nhân sự thực tế.",
+          "after": "Fictional profile for exploring the team directory and administration features. This person is not presented as an actual member of staff."
+        }
+      }
+    },
+    {
+      "table": "TeamMembers",
+      "id": 2,
+      "fields": {
+        "FullName": {
+          "before": "[DEMO] Quốc Bảo",
+          "after": "[Simulation] Quốc Bảo"
+        },
+        "Position": {
+          "before": "Hỗ trợ người ủng hộ (demo)",
+          "after": "Supporter Support (fictional)"
+        },
+        "Bio": {
+          "before": "Hồ sơ hư cấu để xem bố cục đội ngũ và thử chức năng quản trị; không phải nhân sự thực tế.",
+          "after": "Fictional profile for exploring the team directory and administration features. This person is not presented as an actual member of staff."
+        }
+      }
+    },
+    {
+      "table": "TeamMembers",
+      "id": 3,
+      "fields": {
+        "FullName": {
+          "before": "[DEMO] Ngọc Mai",
+          "after": "[Simulation] Ngọc Mai"
+        },
+        "Position": {
+          "before": "Kết nối tình nguyện viên (demo)",
+          "after": "Volunteer Coordinator (fictional)"
+        },
+        "Bio": {
+          "before": "Hồ sơ hư cấu để xem bố cục đội ngũ và thử chức năng quản trị; không phải nhân sự thực tế.",
+          "after": "Fictional profile for exploring the team directory and administration features. This person is not presented as an actual member of staff."
+        }
+      }
+    },
+    {
+      "table": "TeamMembers",
+      "id": 4,
+      "fields": {
+        "FullName": {
+          "before": "[DEMO] Anh Khoa",
+          "after": "[Simulation] Anh Khoa"
+        },
+        "Position": {
+          "before": "Vận hành nền tảng (demo)",
+          "after": "Platform Operations (fictional)"
+        },
+        "Bio": {
+          "before": "Hồ sơ hư cấu để xem bố cục đội ngũ và thử chức năng quản trị; không phải nhân sự thực tế.",
+          "after": "Fictional profile for exploring the team directory and administration features. This person is not presented as an actual member of staff."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 1,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa học nghề bếp, không phải lớp của saigonchildren — Zsolt Bodnár / Pexels #37138035.",
+          "after": "Illustrative culinary training photo; not a saigonchildren class — Zsolt Bodnár / Pexels #37138035."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 2,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa lớp học tại Việt Nam — Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "Illustrative classroom photo in Vietnam — Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 3,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa học sinh học tập tại Lào Cai — JUAN PABLO PAZ / Pexels #35565132.",
+          "after": "Illustrative photo of students learning in Lào Cai — JUAN PABLO PAZ / Pexels #35565132."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 4,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa sự kiện thể thao cộng đồng, không phải Blue Dragon Walk — Ruslan Alekso / Pexels #9687163.",
+          "after": "Illustrative community sports photo; not the Blue Dragon Walk — Ruslan Alekso / Pexels #9687163."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 5,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa lớp học tại Việt Nam — Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "Illustrative classroom photo in Vietnam — Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 6,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa học sinh học tập tại Lào Cai — JUAN PABLO PAZ / Pexels #35565132.",
+          "after": "Illustrative photo of students learning in Lào Cai — JUAN PABLO PAZ / Pexels #35565132."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 7,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa lớp học tại Việt Nam — Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "Illustrative classroom photo in Vietnam — Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 8,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa học sinh học tập tại Lào Cai — JUAN PABLO PAZ / Pexels #35565132.",
+          "after": "Illustrative photo of students learning in Lào Cai — JUAN PABLO PAZ / Pexels #35565132."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 9,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa hoạt động thăm khám sức khỏe — Antoni Shkraba / Pexels #5215023.",
+          "after": "Illustrative health consultation photo — Antoni Shkraba / Pexels #5215023."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 10,
+      "fields": {
+        "Caption": {
+          "before": "Ảnh minh họa hoạt động chăm sóc sức khỏe — Thirdman / Pexels #5327586.",
+          "after": "Illustrative health care photo — Thirdman / Pexels #5327586."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 11,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Antoni Shkraba / Pexels #5215023.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Antoni Shkraba / Pexels #5215023."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 12,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 13,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Thirdman / Pexels #5327586.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Thirdman / Pexels #5327586."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 14,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 15,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Zsolt Bodnár / Pexels #37138035.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Zsolt Bodnár / Pexels #37138035."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 16,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 17,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. JUAN PABLO PAZ / Pexels #35565132.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. JUAN PABLO PAZ / Pexels #35565132."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 18,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 19,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 20,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. JUAN PABLO PAZ / Pexels #35565132.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. JUAN PABLO PAZ / Pexels #35565132."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 21,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Ruslan Alekso / Pexels #9687163.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Ruslan Alekso / Pexels #9687163."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 22,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 23,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Zsolt Bodnár / Pexels #37138035.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Zsolt Bodnár / Pexels #37138035."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 24,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 25,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Antoni Shkraba / Pexels #5215023.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Antoni Shkraba / Pexels #5215023."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 26,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 27,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. Teacher Ray You - Get It! / Pexels #31258390.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. Teacher Ray You - Get It! / Pexels #31258390."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 28,
+      "fields": {
+        "Caption": {
+          "before": "[DEMO] Ảnh minh họa, không phải hoạt động thật. JUAN PABLO PAZ / Pexels #35565132.",
+          "after": "[Simulation] Illustrative photo; not a real campaign activity. JUAN PABLO PAZ / Pexels #35565132."
+        }
+      }
+    },
+    {
+      "table": "GalleryImages",
+      "id": 29,
+      "fields": {
+        "Caption": {
+          "before": "lll",
+          "after": null
+        }
+      }
+    },
+    {
+      "table": "SiteSettings",
+      "id": 1,
+      "fields": {
+        "ContactContent": {
+          "before": "Cấu hình mẫu: thay email, số điện thoại và địa chỉ trước khi sử dụng thực tế.",
+          "after": "Official contact details have not been verified. For help using this learning environment, sign in and open My Questions. An administrator must add approved contact information before this website is used as a real service."
+        }
+      }
+    }
+  ]
+}

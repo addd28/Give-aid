@@ -1,0 +1,45 @@
+# Dependencies and build output
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/coverage/
+**/TestResults/
+**/playwright-report/
+**/test-results/
+.vs/
+*.user
+*.suo
+
+# Secrets and local configuration (commit only explicit example files)
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/appsettings.Local.json
+**/appsettings.Development.local.json
+**/secrets.json
+**/launchSettings.local.json
+
+# Database copies, uploaded content, generated submission packages
+*.bak
+*.trn
+*.mdf
+*.ldf
+storage/
+artifacts/
+**/artifacts/
+.tools/
+*.log
+
+# Flutter / Android machine-specific generated files
+mobile/android/local.properties
+mobile/ios/Flutter/ephemeral/
+
+# Internal workspace notes
+AGENTS.md
+docs/WORKFLOW.md
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,436 @@
+{
+  "database": "GiveAidDB_Development",
+  "edits": [
+    {
+      "table": "ContentPages",
+      "id": 1,
+      "identity": "About Us",
+      "fields": {
+        "Body": {
+          "before": "Every act of generosity can create an opportunity. Give-AID is a place to explore charitable organisations, find a campaign that matters to you and discover ways to support your community.\n\nWe connect interest with action across education, health, the environment and support for people in vulnerable situations. Start by reading a campaign story, sharing its link, registering your interest or exploring the donation process.\n\nA clear journey\nEach campaign brings together its organiser, goal, activity dates, updates and public donation history. Only payments confirmed as successful by the system contribute to fundraising progress. Donors can choose to hide their names in public listings.\n\nTake part in your own way\nYou can contribute time, share skills, introduce a campaign to a friend or ask a question before deciding to participate. Members can follow their activities and private support conversations in their accounts.\n\nAbout this version\nGive-AID currently runs as a learning environment. Records marked [Simulation] are fictional, and payments are simulated: no real money is charged. Sourced reference activities are presented separately. Their inclusion does not establish a partnership or authorise Give-AID to raise funds on behalf of the named organisation.",
+          "after": "Every act of generosity can create an opportunity. Give-AID is a place to explore charitable organizations, find a campaign that matters to you and discover ways to support your community.\n\nWe connect interest with action across education, health, the environment and support for people in vulnerable situations. Start by reading a campaign story, sharing its link, registering your interest or exploring the donation process.\n\nA clear journey\nEach campaign brings together its organizer, goal, activity dates, updates and public donation history. Only payments confirmed as successful by the system contribute to fundraising progress. Donors can choose to hide their names in public listings.\n\nTake part in your own way\nYou can contribute time, share skills, introduce a campaign to a friend or ask a question before deciding to participate. Members can follow their activities and private support conversations in their accounts.\n\nAbout this version\nGive-AID currently runs as a learning environment. Records marked [Simulation] are fictional, and payments are simulated: no real money is charged. Sourced reference activities are presented separately. Their inclusion does not establish a partnership or authorize Give-AID to raise funds on behalf of the named organization.",
+          "previous": "Every act of generosity can create an opportunity. Give-AID is a place to explore charitable organizations, find a campaign that matters to you and discover ways to support your community.\n\nWe connect interest with action across education, health, the environment and support for people in vulnerable situations. Start by reading a campaign story, sharing its link, registering your interest or exploring the donation process.\n\nA clear journey\nEach campaign brings together its organizer, goal, activity dates, updates and public donation history. Only payments confirmed as successful by the system contribute to fundraising progress. Donors can choose to hide their names in public listings.\n\nTake part in your own way\nYou can contribute time, share skills, introduce a campaign to a friend or ask a question before deciding to participate. Members can follow their activities and private support conversations in their accounts.\n\nAbout this version\nGive-AID currently runs as a learning environment. Records marked [Simulation] are fictional, and payments are simulated: no real money is charged. Sourced reference activities are presented separately. Their inclusion does not establish a partnership or authorise Give-AID to raise funds on behalf of the named organization."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 2,
+      "identity": "What We Do",
+      "fields": {
+        "Body": {
+          "before": "Give-AID helps people explore and take part in community activities, from discovering a cause to following published campaign information.\n\nExplore causes that matter to you\nFind campaigns by name, cause or status. Each campaign identifies one organising NGO and one cause so you can understand who is responsible and what the activity aims to support.\n\nFollow a campaign in one place\nCampaign pages bring together stories, dates, photos, fundraising progress and published updates. Public donation history provides search, filters and exports while protecting contact details and private account information.\n\nChoose how to participate\nGuests can explore the donation process without creating an account. Members can register their interest, view their own history and exchange private messages with support. Share opens a Gmail draft or lets you copy a public campaign link.\n\nKeep information current\nAdministrators can edit campaigns, publish updates, answer questions, review registrations and manage organisation profiles. Draft content stays private. Fund-use information should be published only when supported by suitable records; the platform does not invent expenses or receipts.\n\nActivities and transactions marked [Simulation] are for exploring the application. They are not real fundraising or events.",
+          "after": "Give-AID helps people explore and take part in community activities, from discovering a cause to following published campaign information.\n\nExplore causes that matter to you\nFind campaigns by name, cause or status. Each campaign identifies one organizing NGO and one cause so you can understand who is responsible and what the activity aims to support.\n\nFollow a campaign in one place\nCampaign pages bring together stories, dates, photos, fundraising progress and published updates. Public donation history provides search, filters and exports while protecting contact details and private account information.\n\nChoose how to participate\nGuests can explore the donation process without creating an account. Members can register their interest, view their own history and exchange private messages with support. Share opens a Gmail draft or lets you copy a public campaign link.\n\nKeep information current\nAdministrators can edit campaigns, publish updates, answer questions, review registrations and manage organization profiles. Draft content stays private. Fund-use information should be published only when supported by suitable records; the platform does not invent expenses or receipts.\n\nActivities and transactions marked [Simulation] are for exploring the application. They are not real fundraising or events."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 3,
+      "identity": "Our Mission",
+      "fields": {
+        "Body": {
+          "before": "Give-AID aims to make community participation accessible, informed and respectful of everyone involved.\n\nMake it easy to begin\nClear campaign information helps both newcomers and experienced supporters decide how to take part. Reading a story, asking a question or sharing a useful link can be a first step.\n\nSupport informed choices\nOrganisation details, goals, dates and published updates belong together. Fundraising progress reflects payments confirmed by the system. Reference information and fictional simulations must be clearly identified.\n\nRespect privacy\nDonors can hide their names in public history. Email addresses, support conversations and private account records are not promotional content and are not shared with other members.\n\nRecognise different contributions\nTime, skills and community connections matter alongside financial support. Give-AID helps people explore a form of participation suited to their circumstances and availability.",
+          "after": "Give-AID aims to make community participation accessible, informed and respectful of everyone involved.\n\nMake it easy to begin\nClear campaign information helps both newcomers and experienced supporters decide how to take part. Reading a story, asking a question or sharing a useful link can be a first step.\n\nSupport informed choices\nOrganization details, goals, dates and published updates belong together. Fundraising progress reflects payments confirmed by the system. Reference information and fictional simulations must be clearly identified.\n\nRespect privacy\nDonors can hide their names in public history. Email addresses, support conversations and private account records are not promotional content and are not shared with other members.\n\nRecognize different contributions\nTime, skills and community connections matter alongside financial support. Give-AID helps people explore a form of participation suited to their circumstances and availability."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 5,
+      "identity": "Get Involved",
+      "fields": {
+        "Body": {
+          "before": "You can begin with the time and resources available to you. Explore a campaign, read its goals and activity dates, and decide whether you would like to learn more.\n\nRegister your interest\nSelect Register Your Interest on a campaign that is still accepting registrations. Sign in to describe your interests and the support you can offer. Review decisions appear under My Activities.\n\nShare time and skills\nExplain the tasks you would like to help with, such as preparing learning materials, organising supplies or supporting an activity. The coordinator must confirm arrangements and responsibilities for the campaign.\n\nInvite a friend\nOn a campaign page, select Share, then Invite via Gmail or Copy Link. In Gmail, choose the recipient and select Send yourself. Share published information accurately and respect the recipient's choice.\n\nAsk before deciding\nUse My Questions in your account to ask about participation or suggest a collaboration. You can return to the private conversation to read replies.\n\nSimulation campaigns do not run real events. This page explains how to participate through the platform; it is not a job advertisement or a promise that every application will be accepted. Administrator action required: publish verified opportunities and eligibility details when available.",
+          "after": "You can begin with the time and resources available to you. Explore a campaign, read its goals and activity dates, and decide whether you would like to learn more.\n\nRegister your interest\nSelect Register Your Interest on a campaign that is still accepting registrations. Sign in to describe your interests and the support you can offer. Review decisions appear under My Activities.\n\nShare time and skills\nExplain the tasks you would like to help with, such as preparing learning materials, organizing supplies or supporting an activity. The coordinator must confirm arrangements and responsibilities for the campaign.\n\nInvite a friend\nOn a campaign page, select Share, then Invite via Gmail or Copy Link. In Gmail, choose the recipient and select Send yourself. Share published information accurately and respect the recipient's choice.\n\nAsk before deciding\nUse My Questions in your account to ask about participation or suggest a collaboration. You can return to the private conversation to read replies.\n\nSimulation campaigns do not run real events. This page explains how to participate through the platform; it is not a job advertisement or a promise that every application will be accepted. Administrator action required: publish verified opportunities and eligibility details when available."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 7,
+      "identity": "Our Supporters",
+      "fields": {
+        "Body": {
+          "before": "Community activities can be supported through knowledge, time, supplies, coordination and personal connections.\n\nWays to contribute\nParticipants may help with communication, learning materials, transport, professional advice or organising an activity. Roles and arrangements need to be discussed and confirmed before they are announced.\n\nRecognise support respectfully\nGive-AID keeps NGO profiles, partner profiles and donor history separate. A reference listing does not create a partnership, and donors' anonymity choices remain protected.\n\nPublished supporter profiles\nThe list below comes from partner records published by an administrator. Profiles marked [Simulation] and their illustrative logos are fictional. They show how profiles are displayed and managed; they do not confirm real sponsorship or collaboration.\n\nAdministrator action required: add approved partner names, descriptions, logos and website links after the organisations have confirmed the relationship.",
+          "after": "Community activities can be supported through knowledge, time, supplies, coordination and personal connections.\n\nWays to contribute\nParticipants may help with communication, learning materials, transport, professional advice or organizing an activity. Roles and arrangements need to be discussed and confirmed before they are announced.\n\nRecognize support respectfully\nGive-AID keeps NGO profiles, partner profiles and donor history separate. A reference listing does not create a partnership, and donors' anonymity choices remain protected.\n\nPublished supporter profiles\nThe list below comes from partner records published by an administrator. Profiles marked [Simulation] and their illustrative logos are fictional. They show how profiles are displayed and managed; they do not confirm real sponsorship or collaboration.\n\nAdministrator action required: add approved partner names, descriptions, logos and website links after the organizations have confirmed the relationship."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 8,
+      "identity": "Read About Us",
+      "fields": {
+        "Body": {
+          "before": "Give-AID is built around a simple idea: clear information and accessible participation can help people turn interest into action.\n\nBegin by learning\nRead a campaign's story, learn about its organising NGO, review its goals and ask questions. Take time to check the published information before deciding to participate.\n\nFollow the journey\nThe Story, Updates and Donations tabs bring published campaign information together. Signed-in members can view their own donation history, registrations and private support conversations. Sharing always uses the selected campaign's public URL.\n\nAbout the current environment\nGive-AID is a learning application. Records marked [Simulation], fictional profiles and simulated payments allow its workflows to be explored without real money. Sourced reference activities do not mean that Give-AID represents or partners with the organisations mentioned.\n\nExplore further\nVisit What We Do for platform features, Our Mission for its aims, Our Team and Our Supporters for published profiles, or Get Involved for participation guidance. Use My Questions in your account to ask for help and follow the reply.",
+          "after": "Give-AID is built around a simple idea: clear information and accessible participation can help people turn interest into action.\n\nBegin by learning\nRead a campaign's story, learn about its organizing NGO, review its goals and ask questions. Take time to check the published information before deciding to participate.\n\nFollow the journey\nThe Story, Updates and Donations tabs bring published campaign information together. Signed-in members can view their own donation history, registrations and private support conversations. Sharing always uses the selected campaign's public URL.\n\nAbout the current environment\nGive-AID is a learning application. Records marked [Simulation], fictional profiles and simulated payments allow its workflows to be explored without real money. Sourced reference activities do not mean that Give-AID represents or partners with the organizations mentioned.\n\nExplore further\nVisit What We Do for platform features, Our Mission for its aims, Our Team and Our Supporters for published profiles, or Get Involved for participation guidance. Use My Questions in your account to ask for help and follow the reply."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 9,
+      "identity": null,
+      "fields": {
+        "Body": {
+          "before": "How do I donate?\nOpen a campaign and select Donate Now, or use Donate to choose a campaign or cause. Enter your name, contact email and amount, then continue to the simulated payment step. This version does not charge real money. Use only the test cards listed on the payment screen.\n\nDo I need an account?\nGuests can donate without signing in. Keep the private donation link: guest donations do not appear automatically in an account, even if the email address matches. Members can view their own donations under My Donations.\n\nCan I hide my name?\nSelect the option to hide your name from the public donation history. The donor contact details remain available only to authorised administrators and the person with access to the donation.\n\nHow do I invite someone?\nSelect Share on a campaign page, then Invite via Gmail or Copy Link. Gmail opens a draft with the campaign title and public URL. Choose your recipient and send it in Gmail. Opening the draft does not confirm that an email was sent.\n\nHow do I participate or ask for help?\nSign in and select Register Your Interest on an eligible campaign. View decisions under My Activities. Use My Questions for a private support conversation.\n\nWhat if a payment result is pending?\nKeep the existing donation and select Check Result. Wait for the server to confirm the outcome before creating another payment attempt. Only confirmed successful payments contribute to the displayed totals.\n\nWhere can I find campaign updates?\nOpen a campaign and select Updates to read published progress reports and results. Draft updates are not visible on the public website.",
+          "after": "How do I donate?\nOpen a campaign and select Donate Now, or use Donate to choose a campaign or cause. Enter your name, contact email and amount, then continue to the simulated payment step. This version does not charge real money. Use only the test cards listed on the payment screen.\n\nDo I need an account?\nGuests can donate without signing in. Keep the private donation link: guest donations do not appear automatically in an account, even if the email address matches. Members can view their own donations under My Donations.\n\nCan I hide my name?\nSelect the option to hide your name from the public donation history. The donor contact details remain available only to authorized administrators and the person with access to the donation.\n\nHow do I invite someone?\nSelect Share on a campaign page, then Invite via Gmail or Copy Link. Gmail opens a draft with the campaign title and public URL. Choose your recipient and send it in Gmail. Opening the draft does not confirm that an email was sent.\n\nHow do I participate or ask for help?\nSign in and select Register Your Interest on an eligible campaign. View decisions under My Activities. Use My Questions for a private support conversation.\n\nWhat if a payment result is pending?\nKeep the existing donation and select Check Result. Wait for the server to confirm the outcome before creating another payment attempt. Only confirmed successful payments contribute to the displayed totals.\n\nWhere can I find campaign updates?\nOpen a campaign and select Updates to read published progress reports and results. Draft updates are not visible on the public website."
+        }
+      }
+    },
+    {
+      "table": "ContentPages",
+      "id": 11,
+      "identity": "Give-AID Simulation Guide",
+      "fields": {
+        "Body": {
+          "before": "This local learning environment contains fictional simulation records.\n\n1. Open Campaigns and choose an upcoming or ongoing activity marked [Simulation].\n2. Read Story, Updates and Donations. Fund Utilization shows only available published information; this environment does not invent expenses or receipts.\n3. Select Donate Now and use the listed test card beginning with 4242 to explore server-confirmed simulated payment. No real money is charged.\n4. Sign in with a learning account to view your history, register your interest, ask questions or share a campaign through Gmail.\n5. An administrator can review questions, registrations, campaigns and partner profiles.\n\nPeople, organisations, partners and outcomes in simulation records are fictional. Sourced reference activities remain separate. Opening a Gmail draft does not send an email.",
+          "after": "This local learning environment contains fictional simulation records.\n\n1. Open Campaigns and choose an upcoming or ongoing activity marked [Simulation].\n2. Read Story, Updates and Donations. Fund Utilization shows only available published information; this environment does not invent expenses or receipts.\n3. Select Donate Now and use the listed test card beginning with 4242 to explore server-confirmed simulated payment. No real money is charged.\n4. Sign in with a learning account to view your history, register your interest, ask questions or share a campaign through Gmail.\n5. An administrator can review questions, registrations, campaigns and partner profiles.\n\nPeople, organizations, partners and outcomes in simulation records are fictional. Sourced reference activities remain separate. Opening a Gmail draft does not send an email."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 1,
+      "identity": "[Simulation] Education NGO",
+      "fields": {
+        "Description": {
+          "before": "Fictional organisation for development and testing. This is not a real NGO profile.",
+          "after": "Fictional organization for development and testing. This is not a real NGO profile."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 2,
+      "identity": "[Simulation] Community Health NGO",
+      "fields": {
+        "Description": {
+          "before": "Fictional organisation for development and testing. This is not a real NGO profile.",
+          "after": "Fictional organization for development and testing. This is not a real NGO profile."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 3,
+      "identity": null,
+      "fields": {
+        "Description": {
+          "before": "An organisation supporting educational opportunities for disadvantaged children and young people in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.saigonchildren.com/what-we-do/child-development-scholarship-programme/",
+          "after": "An organization supporting educational opportunities for disadvantaged children and young people in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.saigonchildren.com/what-we-do/child-development-scholarship-programme/"
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 4,
+      "identity": null,
+      "fields": {
+        "Description": {
+          "before": "An organisation supporting vulnerable children and families in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.bluedragon.org/",
+          "after": "An organization supporting vulnerable children and families in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.bluedragon.org/"
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 5,
+      "identity": "[Simulation] Quỹ Đồng Hành",
+      "fields": {
+        "Description": {
+          "before": "Fictional organisation in the Give-AID learning environment. It supports simulated donation, registration and question workflows. It does not represent a legal entity or real fundraising.",
+          "after": "Fictional organization in the Give-AID learning environment. It supports simulated donation, registration and question workflows. It does not represent a legal entity or real fundraising."
+        }
+      }
+    },
+    {
+      "table": "Ngos",
+      "id": 6,
+      "identity": "[Simulation] Trung tâm Mầm Xanh",
+      "fields": {
+        "Description": {
+          "before": "Fictional organisation in the Give-AID learning environment. It supports simulated donation, registration and question workflows. It does not represent a legal entity or real fundraising.",
+          "after": "Fictional organization in the Give-AID learning environment. It supports simulated donation, registration and question workflows. It does not represent a legal entity or real fundraising."
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 1,
+      "identity": "[Simulation] Back to School",
+      "fields": {
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "50000000.00",
+          "after": "2500.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 2,
+      "identity": "[Simulation] Community Health",
+      "fields": {
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "30000000.00",
+          "after": "1500.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 3,
+      "identity": "Getting Ready For Work — saigonchildren 2024",
+      "fields": {
+        "Description": {
+          "before": "The Getting Ready For Work programme helps disadvantaged young people learn vocational and social skills and prepare for employment. The saigonchildren 2024 annual report describes vocational training at partner schools and skills classes at Thăng Long School.\n\nThis entry covers the 2024 reporting period. Its displayed date range is a reporting period, not a current enrolment schedule.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.saigonchildren.com/wp-content/uploads/2025/07/EN-Annual-Report-2024.pdf\nLearn about the programme: https://www.saigonchildren.com/what-we-do/getting-ready-for-work/\n\nPhoto sources: https://www.pexels.com/photo/culinary-students-in-training-kitchen-37138035/",
+          "after": "The Getting Ready For Work programme helps disadvantaged young people learn vocational and social skills and prepare for employment. The saigonchildren 2024 annual report describes vocational training at partner schools and skills classes at Thăng Long School.\n\nThis entry covers the 2024 reporting period. Its displayed date range is a reporting period, not a current enrolment schedule.\n\nReference information from public sources. Give-AID is not the organizer and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.saigonchildren.com/wp-content/uploads/2025/07/EN-Annual-Report-2024.pdf\nLearn about the programme: https://www.saigonchildren.com/what-we-do/getting-ready-for-work/\n\nPhoto sources: https://www.pexels.com/photo/culinary-students-in-training-kitchen-37138035/"
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 4,
+      "identity": "New Classrooms at Phương Ninh School — 2025",
+      "fields": {
+        "Description": {
+          "before": "On 20 May 2025, BASF Vietnam and its partners handed over four classrooms and a playground at Phương Ninh Primary and Secondary School. According to the BASF announcement, the facilities serve about 150 students each year and form part of a learning-environment improvement programme delivered with Saigon Children’s Charity.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/en/media/news-releases/vn/2025/05/vn-25-55\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+          "after": "On 20 May 2025, BASF Vietnam and its partners handed over four classrooms and a playground at Phương Ninh Primary and Secondary School. According to the BASF announcement, the facilities serve about 150 students each year and form part of a learning-environment improvement programme delivered with Saigon Children’s Charity.\n\nReference information from public sources. Give-AID is not the organizer and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/en/media/news-releases/vn/2025/05/vn-25-55\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/"
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 5,
+      "identity": "Blue Dragon Walk 2025 — Walking for Children",
+      "fields": {
+        "Description": {
+          "before": "Blue Dragon announced a community walk on 14 September 2025, with participants in several cities. The activity brought people together to support vulnerable children and families in Vietnam. The organisation published its recap on 17 September 2025.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.bluedragon.org/latest-news/the-blue-dragon-walk-has-been-a-huge-success-and-its-still-going/\n\nPhoto sources: https://www.pexels.com/photo/people-walking-on-the-street-9687163/",
+          "after": "Blue Dragon announced a community walk on 14 September 2025, with participants in several cities. The activity brought people together to support vulnerable children and families in Vietnam. The organization published its recap on 17 September 2025.\n\nReference information from public sources. Give-AID is not the organizer and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.bluedragon.org/latest-news/the-blue-dragon-walk-has-been-a-huge-success-and-its-still-going/\n\nPhoto sources: https://www.pexels.com/photo/people-walking-on-the-street-9687163/"
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 6,
+      "identity": "New Classroom and Playground at Ba Chúc Kindergarten — 2026",
+      "fields": {
+        "Description": {
+          "before": "On 19 March 2026, a new classroom and playground opened at Ba Chúc Kindergarten. The BASF announcement states that saigonchildren coordinated the project to provide a safe learning environment for about 40 children. It is the ninth school-support project in the programme run by BASF and its partners.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/vi/media/news-releases/vn/2026/03/vn-26-29\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+          "after": "On 19 March 2026, a new classroom and playground opened at Ba Chúc Kindergarten. The BASF announcement states that saigonchildren coordinated the project to provide a safe learning environment for about 40 children. It is the ninth school-support project in the programme run by BASF and its partners.\n\nReference information from public sources. Give-AID is not the organizer and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/vi/media/news-releases/vn/2026/03/vn-26-29\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/"
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 7,
+      "identity": "[Simulation] School Bags for Children",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — School Bags for Children. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 60,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — School Bags for Children. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $3,000.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "60000000.00",
+          "after": "3000.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 8,
+      "identity": "[Simulation] Community Health Checks",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — Community Health Checks. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 45,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — Community Health Checks. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $2,250.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "45000000.00",
+          "after": "2250.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 9,
+      "identity": "[Simulation] Nutritious Meals for Children",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — Nutritious Meals for Children. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 40,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — Nutritious Meals for Children. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $2,000.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "40000000.00",
+          "after": "2000.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 10,
+      "identity": "[Simulation] A Greener Neighbourhood",
+      "fields": {
+        "Title": {
+          "before": "[Simulation] A Greener Neighbourhood",
+          "after": "[Simulation] A Greener Neighborhood"
+        },
+        "Description": {
+          "before": "SIMULATED ACTIVITY — A Greener Neighbourhood. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 25,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — A Greener Neighborhood. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $1,250.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "25000000.00",
+          "after": "1250.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 11,
+      "identity": "[Simulation] Weekend Volunteering",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — Weekend Volunteering. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 30,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — Weekend Volunteering. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $1,500.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "30000000.00",
+          "after": "1500.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 12,
+      "identity": "[Simulation] Inclusive Learning Spaces",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — Inclusive Learning Spaces. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 80,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — Inclusive Learning Spaces. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $4,000.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "80000000.00",
+          "after": "4000.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 13,
+      "identity": "[Simulation] A Warm Tết for Older People",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — A Warm Tết for Older People. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 20,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — A Warm Tết for Older People. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $1,000.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "20000000.00",
+          "after": "1000.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 14,
+      "identity": "[Simulation] Digital Skills for Women",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — Digital Skills for Women. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 35,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — Digital Skills for Women. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $1,750.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "35000000.00",
+          "after": "1750.00"
+        }
+      }
+    },
+    {
+      "table": "Programmes",
+      "id": 15,
+      "identity": "[Simulation] Community Careers Day",
+      "fields": {
+        "Description": {
+          "before": "SIMULATED ACTIVITY — Community Careers Day. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is 50,000,000 VND: 70% for supplies, 20% for organisation and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity.",
+          "after": "SIMULATED ACTIVITY — Community Careers Day. This fictional campaign is used to explore Give-AID workflows. Payments are simulated and no real money is charged.\n\nIllustrative goal: connect 100 supporters, prepare resources and plan a safe community activity.\n\nIllustrative plan: assess needs, publish a list of supplies, accept registrations, prepare materials, carry out the activity and review it. The simulated budget is $2,500.00 USD: 70% for supplies, 20% for organization and 10% for transport. This is a plan, not an actual expense record or receipt.\n\nExplore public or anonymous giving, history, Gmail sharing, volunteer registration and account questions. Pexels photos are illustrations and do not show this activity."
+        },
+        "Currency": {
+          "before": "VND",
+          "after": "USD"
+        },
+        "TargetAmount": {
+          "before": "50000000.00",
+          "after": "2500.00"
+        }
+      }
+    },
+    {
+      "table": "SiteSettings",
+      "id": 1,
+      "identity": null,
+      "fields": {
+        "DefaultCurrency": {
+          "before": "VND",
+          "after": "USD"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+.admin-donations { min-width: 0; }
+.donation-manager-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.donation-manager-heading h2 { font-size: 22px; line-height: 1.4; letter-spacing: -.025em; font-weight: 650; }
+.donation-manager-heading p { margin-top: 7px; font-size: 12px; line-height: 1.8; color: var(--muted); }
+.donation-manager-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.donation-manager-controls > label { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600; }
+.donation-manager-controls select { min-height: 40px; padding: 6px 8px; border: 1px solid var(--border-control); border-radius: 8px; font-size: 12px; }
+.donation-manager-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.donation-manager-metrics > .data-message, .donation-manager-metrics > .form-error { grid-column: 1 / -1; }
+.donation-manager-metric { display: flex; flex-direction: column; min-width: 0; gap: 9px; padding: 15px 17px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-card); text-align: left; }
+.donation-manager-metric:hover { border-color: var(--action-primary); box-shadow: 0 4px 16px var(--shadow-soft); }
+.donation-manager-metric > span { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.donation-manager-metric > span svg { color: var(--action-primary); flex-shrink: 0; }
+.donation-manager-metric > strong { font-size: clamp(20px, 1.8vw, 29px); line-height: 1.4; font-weight: 650; letter-spacing: -.04em; color: var(--heading); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.donation-manager-metric > small { margin-top: auto; color: var(--muted); font-size: 10px; line-height: 1.7; }
+.donation-manager-metric--primary { background: var(--action-primary); border-color: var(--action-primary); }
+.donation-manager-metric--primary > strong, .donation-manager-metric--primary > span svg { color: var(--text-inverse); }
+.donation-manager-metric--primary > span, .donation-manager-metric--primary > small { color: var(--text-inverse-muted); }
+.donation-manager-metric--primary:focus-visible { outline-color: var(--accent); }
+.donation-manager-scope { margin-block: 9px 15px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.donation-manager-panel { border: 1px solid var(--line); border-radius: 14px; background: var(--surface-card); }
+.donation-manager-filters { padding: 16px 20px 9px; }
+.donation-manager-search { display: flex; align-items: center; gap: 12px; min-height: 44px; border: 1px solid var(--border-control); border-radius: 9px; padding: 4px 4px 4px 14px; }
+.donation-manager-search > svg { flex-shrink: 0; color: var(--muted); }
+.donation-manager-search > input { flex: 1; min-width: 0; padding: 6px 0; border: 0; outline: none; font-size: 13px; background: transparent; }
+.donation-manager-search:focus-within { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.donation-manager-search > .button { flex-shrink: 0; }
+.donation-manager-filters label { display: grid; gap: 7px; min-width: 0; font-size: 11px; font-weight: 500; line-height: 1.6; }
+.donation-manager-filters label > select, .donation-manager-filters label > input { width: 100%; min-width: 0; min-height: 40px; padding: 8px 10px; border: 1px solid var(--border-control); border-radius: 7px; font-size: 12px; background: var(--surface-card); }
+.donation-manager-filters select:disabled { opacity: .5; }
+.donation-manager-advanced { margin-top: 7px; }
+.donation-manager-advanced > summary { display: flex; align-items: center; min-height: 36px; gap: 7px; width: fit-content; cursor: pointer; font-size: 13px; font-weight: 600; line-height: 1.6; color: var(--action-primary); }
+.donation-manager-advanced > summary::marker { content: ''; }
+.donation-manager-advanced > div { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 12px; padding-top: 10px; }
+.donation-manager-advanced > .donation-manager-filter-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.donation-manager-advanced > div > span { grid-column: 1 / -1; color: var(--muted); font-size: 10px; }
+.donation-manager-clear { margin-top: 12px; padding-block: 5px; font-size: 11px; color: var(--action-primary); text-decoration: underline; text-underline-offset: 3px; }
+.donation-manager-filters > .form-error { margin-top: 14px; }
+.donation-manager-quick { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 20px 12px; }
+.donation-manager-quick button { min-height: 32px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 7px; font-size: 11px; color: var(--muted); background: var(--surface-card); }
+.donation-manager-quick button[aria-pressed=true] { border-color: var(--action-primary); background: var(--surface-soft); color: var(--action-primary); font-weight: 600; }
+.donation-manager-tabs { display: flex; gap: 22px; padding-inline: 24px; overflow-x: auto; border-block: 1px solid var(--line); background: var(--surface-canvas); }
+.donation-manager-tabs > button { flex-shrink: 0; min-height: 48px; padding-block: 12px; border-bottom: 2px solid transparent; font-size: 12px; color: var(--muted); }
+.donation-manager-tabs > button[aria-selected=true] { border-bottom-color: var(--action-primary); color: var(--action-primary); font-weight: 600; }
+.donation-manager-results { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 20px 24px; }
+.donation-manager-results h3 { font-size: 14px; font-weight: 600; }
+.donation-manager-results > span { color: var(--muted); font-size: 11px; }
+.donation-manager-view > .data-message, .donation-manager-view > .form-error { margin-inline: 24px; }
+.account-content .donation-manager-view > .table-scroll { margin-block: 0; border-inline: 0; border-radius: 0; }
+.account-content .donation-manager-table .data-table { min-width: 1040px; }
+.account-content .donation-manager-view .data-table td { padding: 17px 18px; vertical-align: top; max-width: 250px; }
+.account-content .donation-manager-view .data-table th { font-size: 10px; padding: 12px 18px; }
+.donation-manager-view .table-subtitle { display: block; margin-top: 6px; font-size: 10px; line-height: 1.7; color: var(--muted); white-space: normal; overflow-wrap: anywhere; }
+.donation-code-link { font-size: 11px; font-weight: 600; }
+.donation-target-kind { display: inline-flex; padding: 3px 7px; margin-bottom: 7px; border-radius: 5px; background: var(--surface-soft); color: var(--action-primary); font-size: 9px; line-height: 1.6; }
+.donation-target-kind[data-general=true] { background: var(--warning-bg); color: var(--warning-text); }
+.donation-target-name { display: block; font-weight: 500; font-size: 12px; line-height: 1.7; }
+.donation-ngo-name { display: inline-flex; align-items: flex-start; gap: 6px; font-size: 11px; line-height: 1.7; }
+.donation-ngo-name svg { margin-top: 3px; flex-shrink: 0; }
+.donation-unassigned { font-size: 11px; color: var(--warning-text); }
+.donation-donor-kind { display: block; color: var(--muted); font-size: 9px; line-height: 1.7; margin-top: 6px; }
+.donation-manager-money { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.donation-needs-review { display: block; max-width: 125px; margin-top: 7px; font-size: 10px; line-height: 1.6; color: var(--warning-text); }
+.donation-detail-link { display: inline-flex; align-items: center; gap: 5px; color: var(--action-primary); font-size: 10px; line-height: 1.6; white-space: nowrap; }
+.donation-detail-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.donation-manager-empty { display: grid; justify-items: center; gap: 11px; padding: 42px 24px; color: var(--muted); text-align: center; font-size: 12px; line-height: 1.8; }
+.donation-manager-empty > svg { color: var(--action-primary); }
+.donation-manager-empty h3 { font-size: 16px; font-weight: 600; }
+.donation-breakdown-note { padding: 0 24px 20px; font-size: 11px; line-height: 1.8; color: var(--muted); }
+.donation-lookup { position: relative; min-width: 0; }
+.donation-lookup > label { margin-bottom: 7px; }
+.donation-lookup-control { display: flex; align-items: center; gap: 7px; min-height: 40px; padding-inline: 9px; border: 1px solid var(--border-control); border-radius: 7px; color: var(--muted); }
+.donation-lookup-control > svg { flex-shrink: 0; }
+.donation-lookup-control > input { width: 100%; flex: 1; min-width: 0; min-height: 38px; padding: 7px 0; border: 0; outline: none; font-size: 12px; text-overflow: ellipsis; background: transparent; }
+.donation-lookup-control:focus-within { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.donation-lookup-control:has(input:disabled) { opacity: .5; background: var(--surface-canvas); }
+.donation-lookup-control > button { display: grid; place-items: center; width: 22px; height: 28px; flex-shrink: 0; }
+.donation-lookup-dropdown { position: absolute; z-index: 35; top: calc(100% + 6px); left: 0; min-width: 220px; width: 100%; padding: 5px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-card); box-shadow: 0 12px 30px var(--shadow-panel); }
+.donation-lookup-dropdown [role=listbox] { max-height: 230px; overflow-y: auto; overscroll-behavior: contain; }
+.donation-lookup-dropdown [role=option] { display: block; width: 100%; padding: 10px; border-radius: 5px; font-size: 12px; line-height: 1.7; text-align: left; overflow-wrap: anywhere; }
+.donation-lookup-dropdown [role=option]:hover, .donation-lookup-dropdown [data-active=true] { background: var(--surface-soft); }
+.donation-lookup-dropdown [aria-selected=true] { font-weight: 600; color: var(--action-primary); }
+.donation-lookup-more { width: 100%; margin-top: 5px; padding: 10px; border-top: 1px solid var(--line); font-size: 11px; color: var(--action-primary); }
+.donation-lookup-dropdown .data-message { padding: 10px; font-size: 11px; }
+.donation-admin-purpose { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 22px; margin-block: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-card); }
+.donation-admin-purpose > div { display: grid; gap: 8px; }
+.donation-admin-purpose span { font-size: 11px; color: var(--muted); }
+.donation-admin-purpose strong { font-size: 13px; line-height: 1.7; font-weight: 600; }
+.donation-admin-purpose > p { grid-column: 1 / -1; font-size: 12px; line-height: 1.8; color: var(--warning-text); }
+@media (max-width: 1040px) { .donation-manager-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }.donation-manager-advanced > .donation-manager-filter-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .donation-manager-heading { align-items: flex-start; }.donation-manager-heading h2 { font-size: 20px; }
+  .donation-manager-metrics { gap: 10px; }.donation-manager-metric { padding: 15px 12px; gap: 12px; }.donation-manager-metric > strong { font-size: 20px; }.donation-manager-metric > span { font-size: 11px; }
+  .donation-manager-filters { padding: 14px; }.donation-manager-advanced > div, .donation-manager-advanced > .donation-manager-filter-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }.donation-manager-advanced .donation-lookup { grid-column: 1 / -1; }
+  .donation-manager-search { gap: 8px; padding-left: 10px; }.donation-manager-search > input { font-size: 12px; }
+  .donation-manager-quick { padding-inline: 16px; }.donation-manager-tabs { padding-inline: 16px; gap: 18px; }.donation-manager-results { padding: 18px 16px; }
+  .donation-admin-purpose { grid-template-columns: 1fr; gap: 14px; }
+  .account-content .donation-manager-table .data-table { min-width: 0; border: 0; }
+  .donation-manager-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .donation-manager-table tbody { display: grid; gap: 14px; padding: 4px 16px 16px; }
+  .donation-manager-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 12px; padding: 16px; border: 1px solid var(--line); border-radius: 11px; }
+  .account-content .donation-manager-table .data-table td { min-width: 0; max-width: none; border: 0; padding: 0; font-size: 12px; }
+  .donation-manager-table td:first-child, .donation-manager-table td:nth-child(2), .donation-manager-table td:last-child { grid-column: 1 / -1; }
+  .donation-manager-table td[data-label]::before { content: attr(data-label); display: block; margin-bottom: 6px; color: var(--muted); font-size: 10px; }
+  .donation-manager-table .donation-manager-money { text-align: left; white-space: normal; overflow-wrap: anywhere; font-weight: 600; }
+  .donation-manager-table td:last-child { text-align: right; padding-top: 8px !important; border-top: 1px solid var(--line) !important; }
+}

@@ -1,0 +1,28 @@
+name: giveaid_mobile
+description: "GIVE-AID campaigns, giving and volunteering."
+publish_to: 'none'
+version: 0.2.0+2
+
+environment:
+  sdk: ^3.13.1
+
+dependencies:
+  file_selector: ^1.1.0
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^11.2.0
+  flutter_widget_from_html_core: ^0.17.4
+  http: ^1.6.0
+  http_parser: ^4.1.2
+  share_plus: ^13.3.1
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/campaign-hero.webp

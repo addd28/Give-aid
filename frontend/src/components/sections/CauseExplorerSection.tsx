@@ -1,0 +1,13 @@
+import { useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import { Heart, ArrowRight } from 'lucide-react'
+import { useResource } from '../../api/useResource'
+import { DataState } from '../DataStates'
+import type { DirectoryEntry, PageResult } from '../../shared/accounts'
+import { SectionFrame } from './SectionFrame'
+export function CauseExplorerSection() {
+  const [search, setSearch] = useState('')
+  const navigate = useNavigate()
+  const causes = useResource<PageResult<DirectoryEntry>>('/api/causes?pageSize=9')
+  return <SectionFrame id="find-your-cause"><div className="bg-dusk-atmosphere relative isolate overflow-hidden rounded-2xl border border-[var(--border-subtle)] px-4 py-14 sm:px-8 md:py-20 lg:py-24"><div className="mx-auto max-w-3xl text-center"><span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-control)] bg-[var(--surface-card)] px-3 py-1 font-mono-ticker text-xs text-[var(--text-primary)]"><Heart className="size-3 text-[var(--text-primary)]" /> FIND YOUR CAUSE</span><h2 className="headline-m mt-4 text-[var(--heading)]">What would you like to change?</h2><p className="body-m mx-auto mt-3 max-w-[540px] text-[var(--text-muted)]">Search published campaigns, or explore a cause close to your heart.</p><form className="mt-8 flex flex-col gap-3 rounded-xl bg-[var(--surface-card)] p-3 sm:flex-row" onSubmit={event => { event.preventDefault(); const q = search.trim(); navigate(q ? '/programmes?search=' + encodeURIComponent(q) : '/programmes') }}><label className="sr-only" htmlFor="campaign-search">Search campaigns</label><input id="campaign-search" type="search" maxLength={100} value={search} onChange={event => setSearch(event.target.value)} placeholder="Search by campaign title" className="min-w-0 flex-1 rounded-lg px-3 py-3 text-[var(--text-primary)]" /><button className="button button-primary">Find Campaigns <ArrowRight className="size-4" /></button></form><div className="cause-results mt-6 text-[var(--text-primary)]"><DataState {...causes} english />{causes.data && <>{!causes.data.items.length && <p>No causes have been published yet.</p>}<div className="flex flex-wrap justify-center gap-2">{causes.data.items.map(cause => <Link key={cause.id} to={'/causes/' + cause.slug} className="rounded-full border border-[var(--border-control)] bg-[var(--surface-card)] px-4 py-2 text-sm transition-colors hover:bg-[var(--surface-pressed)] hover:text-[var(--action-primary)]">{cause.name}</Link>)}</div></>}</div><Link className="mt-6 inline-block text-sm font-medium text-[var(--text-primary)]" to="/causes">Explore All Causes &rarr;</Link></div></div></SectionFrame>
+}

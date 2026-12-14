@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "verifiedOn": "2026-11-05",
+  "ngos": [
+    {
+      "slug": "saigon-childrens-charity",
+      "name": "Saigon Children’s Charity CIO",
+      "websiteUrl": "https://www.saigonchildren.com/",
+      "address": "Ho Chi Minh City, Vietnam",
+      "description": "An organisation supporting educational opportunities for disadvantaged children and young people in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.saigonchildren.com/what-we-do/child-development-scholarship-programme/"
+    },
+    {
+      "slug": "blue-dragon-childrens-foundation",
+      "name": "Blue Dragon Children’s Foundation",
+      "websiteUrl": "https://www.bluedragon.org/",
+      "address": "Hà Nội, Vietnam",
+      "email": "info@bdcf.org",
+      "description": "An organisation supporting vulnerable children and families in Vietnam. This reference profile is based on its official website. Inclusion does not establish a partnership with Give-AID. Source: https://www.bluedragon.org/"
+    }
+  ],
+  "photos": [
+    {
+      "id": 31258390,
+      "author": "Teacher Ray You - Get It!",
+      "page": "https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/",
+      "caption": "Illustrative classroom photo in Vietnam",
+      "file": "images/31258390.jpg",
+      "sha256": "62df52fe97a8288900f3c15b34465c0a46e25edc7a6bb644137963f73d393221",
+      "license": "https://www.pexels.com/license/",
+      "download": "https://images.pexels.com/photos/31258390/pexels-photo-31258390.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "id": 35565132,
+      "author": "JUAN PABLO PAZ",
+      "page": "https://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+      "caption": "Illustrative photo of students learning in Lào Cai",
+      "file": "images/35565132.jpg",
+      "sha256": "f1c0d6fba6e6e6eb5ae6424093234882b7fddf7007b533eb8189465e0c28282c",
+      "license": "https://www.pexels.com/license/",
+      "download": "https://images.pexels.com/photos/35565132/pexels-photo-35565132.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "id": 37138035,
+      "author": "Zsolt Bodnár",
+      "page": "https://www.pexels.com/photo/culinary-students-in-training-kitchen-37138035/",
+      "caption": "Illustrative culinary training photo; not a saigonchildren class",
+      "file": "images/37138035.jpg",
+      "sha256": "e9d14ea5938475b24301fc6954c4331170e3daf1ccfc090d4b9a9a6e63ee0eb8",
+      "license": "https://www.pexels.com/license/",
+      "download": "https://images.pexels.com/photos/37138035/pexels-photo-37138035.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "id": 9687163,
+      "author": "Ruslan Alekso",
+      "page": "https://www.pexels.com/photo/people-walking-on-the-street-9687163/",
+      "caption": "Illustrative community sports photo; not the Blue Dragon Walk",
+      "file": "images/9687163.jpg",
+      "sha256": "3108bd30dfc29f960d3bf6effc0111874e7caba774c5e1bafff7541b3b2bd319",
+      "license": "https://www.pexels.com/license/",
+      "download": "https://images.pexels.com/photos/9687163/pexels-photo-9687163.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "id": 5215023,
+      "author": "Antoni Shkraba",
+      "page": "https://www.pexels.com/photo/doctor-checking-the-heart-rate-of-a-man-5215023/",
+      "caption": "Illustrative health consultation photo",
+      "file": "images/5215023.jpg",
+      "sha256": "2cd92428981cc44222c5c9c912b025bf6165e78db49dff6e3354473edbd10f43",
+      "license": "https://www.pexels.com/license/",
+      "download": "https://images.pexels.com/photos/5215023/pexels-photo-5215023.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    },
+    {
+      "id": 5327586,
+      "author": "Thirdman",
+      "page": "https://www.pexels.com/photo/a-person-in-white-long-sleeves-checking-up-the-back-of-the-patient-using-stethoscope-5327586/",
+      "caption": "Illustrative health care photo",
+      "file": "images/5327586.jpg",
+      "sha256": "7f4ad3d1e38d29891fbdd22146bc3f9793cc5e217a56f624f3f89f942018b147",
+      "license": "https://www.pexels.com/license/",
+      "download": "https://images.pexels.com/photos/5327586/pexels-photo-5327586.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    }
+  ],
+  "programmes": [
+    {
+      "slug": "saigonchildren-nghe-nghiep-2024",
+      "title": "Getting Ready For Work — saigonchildren 2024",
+      "ngoSlug": "saigon-childrens-charity",
+      "causeSlug": "employment",
+      "location": "Ho Chi Minh City, Vietnam",
+      "startsAtUtc": "2023-12-31T17:00:00Z",
+      "endsAtUtc": "2024-12-31T16:59:59Z",
+      "photoIds": [
+        37138035
+      ],
+      "description": "The Getting Ready For Work programme helps disadvantaged young people learn vocational and social skills and prepare for employment. The saigonchildren 2024 annual report describes vocational training at partner schools and skills classes at Thăng Long School.\n\nThis entry covers the 2024 reporting period. Its displayed date range is a reporting period, not a current enrolment schedule.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.saigonchildren.com/wp-content/uploads/2025/07/EN-Annual-Report-2024.pdf\nLearn about the programme: https://www.saigonchildren.com/what-we-do/getting-ready-for-work/\n\nPhoto sources: https://www.pexels.com/photo/culinary-students-in-training-kitchen-37138035/",
+      "source": "https://www.saigonchildren.com/wp-content/uploads/2025/07/EN-Annual-Report-2024.pdf",
+      "additionalSource": "https://www.saigonchildren.com/what-we-do/getting-ready-for-work/"
+    },
+    {
+      "slug": "phuong-ninh-lop-hoc-2025",
+      "title": "New Classrooms at Phương Ninh School — 2025",
+      "ngoSlug": "saigon-childrens-charity",
+      "causeSlug": "education",
+      "location": "Phụng Hiệp, Hậu Giang, Vietnam",
+      "startsAtUtc": "2025-05-19T17:00:00Z",
+      "endsAtUtc": "2025-05-20T16:59:59Z",
+      "photoIds": [
+        31258390,
+        35565132
+      ],
+      "description": "On 20 May 2025, BASF Vietnam and its partners handed over four classrooms and a playground at Phương Ninh Primary and Secondary School. According to the BASF announcement, the facilities serve about 150 students each year and form part of a learning-environment improvement programme delivered with Saigon Children’s Charity.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/en/media/news-releases/vn/2025/05/vn-25-55\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+      "source": "https://www.basf.com/vn/en/media/news-releases/vn/2025/05/vn-25-55"
+    },
+    {
+      "slug": "blue-dragon-walk-2025",
+      "title": "Blue Dragon Walk 2025 — Walking for Children",
+      "ngoSlug": "blue-dragon-childrens-foundation",
+      "causeSlug": "children",
+      "location": "Community activities in several countries",
+      "startsAtUtc": "2025-09-13T17:00:00Z",
+      "endsAtUtc": "2025-09-14T16:59:59Z",
+      "photoIds": [
+        9687163
+      ],
+      "description": "Blue Dragon announced a community walk on 14 September 2025, with participants in several cities. The activity brought people together to support vulnerable children and families in Vietnam. The organisation published its recap on 17 September 2025.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.bluedragon.org/latest-news/the-blue-dragon-walk-has-been-a-huge-success-and-its-still-going/\n\nPhoto sources: https://www.pexels.com/photo/people-walking-on-the-street-9687163/",
+      "source": "https://www.bluedragon.org/latest-news/the-blue-dragon-walk-has-been-a-huge-success-and-its-still-going/"
+    },
+    {
+      "slug": "ba-chuc-lop-hoc-2026",
+      "title": "New Classroom and Playground at Ba Chúc Kindergarten — 2026",
+      "ngoSlug": "saigon-childrens-charity",
+      "causeSlug": "education",
+      "location": "Ba Chúc, An Giang, Vietnam",
+      "startsAtUtc": "2026-03-18T17:00:00Z",
+      "endsAtUtc": "2026-03-19T16:59:59Z",
+      "photoIds": [
+        31258390,
+        35565132
+      ],
+      "description": "On 19 March 2026, a new classroom and playground opened at Ba Chúc Kindergarten. The BASF announcement states that saigonchildren coordinated the project to provide a safe learning environment for about 40 children. It is the ninth school-support project in the programme run by BASF and its partners.\n\nReference information from public sources. Give-AID is not the organiser and does not accept donations for this entry. Captioned photos are illustrations, not evidence of the programme.\nSource: https://www.basf.com/vn/vi/media/news-releases/vn/2026/03/vn-26-29\n\nPhoto sources: https://www.pexels.com/photo/children-engaged-in-classroom-activity-in-vietnam-31258390/\nhttps://www.pexels.com/photo/young-students-studying-in-rural-vietnam-classroom-35565132/",
+      "source": "https://www.basf.com/vn/vi/media/news-releases/vn/2026/03/vn-26-29"
+    }
+  ],
+  "existingProgrammePhotos": [
+    {
+      "slug": "tiep-buoc-den-truong-mau",
+      "photoIds": [
+        31258390,
+        35565132
+      ]
+    },
+    {
+      "slug": "suc-khoe-cong-dong-mau",
+      "photoIds": [
+        5215023,
+        5327586
+      ]
+    }
+  ]
+}
